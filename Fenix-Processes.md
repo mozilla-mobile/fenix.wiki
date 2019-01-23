@@ -20,7 +20,7 @@ This browser add-on tool, when used properly can help, provide a detailed view o
 ## Github Milestones
 - UX Backlog: UX and product make sure this backlog stays up-to-date and complete. It's prioritized by P* labels and organized in a list (highest priority at the top). UX/product should only move an issue into a sprint if the UX task has been t-shirt sized, and assigned to a designer. User story/What/Acceptance criteria should be filled out by either PM or UX.
 UX work should ideally always trailing the corresponding eng work by 1-2 sprints (depending on the work). If UX issues are too big, make the main issue into an Epics and create individual issues, reporting back to the epic, and move them into the Milestone x backlog.
-- Meta MVPs: This is the list of meta's (epics) that we know will need to be finished, broken down into, for MVP. Metas, when using Zenhub. How do you know what Meta belongs to what milestone, use this board to review: 
+- Meta MVPs: This is the list of meta's (epics) that we know will need to be finished, broken down into, for MVP. Metas, when using Zenhub. Issues in this milestone stay and won't be removed, rather closed to see overall progress towards the MVP
 - Milestone x backlog: Broken down issues that should have an epic assigned (where applicable), sized and ready for eng. 
 
 How do you know what Meta Eng or UX issues belong to what milestone, use this board to review: https://github.com/orgs/mozilla-mobile/projects/5 or check the "Projects" label inside the individual issue.
