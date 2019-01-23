@@ -26,8 +26,13 @@ UX work should ideally always trailing the corresponding eng work by 1-2 sprints
 How do you know what Meta Eng or UX issues belong to what milestone, use this board to review: https://github.com/orgs/mozilla-mobile/projects/5 or check the "Projects" label inside the individual issue.
 
 
-# Milestones
+## Milestones
 - Milestones represent gates needed to deliver the MVP. We currently anticipate 5 milestones until end of June 2019. 
 - Milestones cover 2 2-week sprints for the APT team, and 4 1-week sprints for the A/C team.
 - The milestone description should include the main purpose and goal of the milestone and what high-level features and functionality should be delivered at the end
 - A demo is suggested at the end of the second milestone sprint
+
+## Open Questions
+- should we continue to use MVP board (projects)?
+- should we move to numeric estimates via Zenhub
+- 
