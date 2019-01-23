@@ -23,7 +23,7 @@ UX work should ideally always trailing the corresponding eng work by 1-2 sprints
 - Meta MVPs: This is the list of meta's (epics) that we know will need to be finished, broken down into, for MVP. Metas, when using Zenhub. How do you know what Meta belongs to what milestone, use this board to review: 
 - Milestone x backlog: Broken down issues that should have an epic assigned (where applicable), sized and ready for eng. 
 
-How do you know what Meta Eng or UX issues belong to what milestone, use this board to review: https://github.com/orgs/mozilla-mobile/projects/5
+How do you know what Meta Eng or UX issues belong to what milestone, use this board to review: https://github.com/orgs/mozilla-mobile/projects/5 or check the "Projects" label inside the individual issue.
 
 
 # Milestones
