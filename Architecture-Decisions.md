@@ -2,6 +2,19 @@ These are some of the major architecture decisions we've made so far in Fenix. [
 
 ---
 
+# Goals
+
+Our architecture should:
+
+* Have classes which aim to fulfill a single responsibility, thereby separating concerns.
+* Improve the ability of developers to write effective automated unit and UI tests.
+* Make the bulk of application code more readable, easing onboarding of contributors.
+* Improve the ability to debug application errors with useful stack traces.
+* Be amenable to code reuse when desirable.
+* Handle A/B experimentation without vast code branches or confusion.
+
+---
+
 # Component Architecture
 
 ## Context
