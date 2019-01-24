@@ -24,6 +24,8 @@ Here are some videos of Juliano Moraes of Netflix describing their architecture:
 
 Here's a [sample repository](https://github.com/julianomoraes/componentizationArch) demonstrating in a very simple form how it functions.
 
+The goal of software architecture is to minimize the cost of change. This decision is possibly the biggest factor for reducing the cost of changes to Fenix. It also plays well with the Android Components project, which provides so many of the components that will make up this project.
+
 ## Consequences
 
 We will package the UI into components which are reusable and can be remixed for A/B layout tests.
