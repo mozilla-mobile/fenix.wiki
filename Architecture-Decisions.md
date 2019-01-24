@@ -15,6 +15,7 @@ Netflix's architecture moves all UX-related code away from activities and fragme
 Here are some videos of Juliano Moraes of Netflix describing their architecture:
 
 [DroidCon NYC part 1 video](https://www.youtube.com/watch?v=dS9gho9Rxn4)
+
 [DroidCon SF part 2 video](https://www.youtube.com/watch?v=1cWwfh_5ZQs)
 
 Here's a [sample repository](https://github.com/julianomoraes/componentizationArch) demonstrating in a very simple form how it functions.
