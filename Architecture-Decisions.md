@@ -69,7 +69,7 @@ Race conditions are the bane of Android apps everywhere. They often happen becau
 
 ## Decision
 
-The best solution is to have all state changes flow in a functional, reactive manner out from a single source of truth with careful thread locking as required.
+The best solution is to have all state changes flow in a functional, reactive manner out from a single source of truth with careful thread locking as required. This solution will be familiar to anyone who has worked with Redux or Flux.
 
 Within each component, we'd like state changes to occur in a cycle. The user interface's contents are rendered by presenting an initial ViewState to the screen. When the user interacts with the app, a Change object is passed to a state reducer. The reducer function copies the current, immutable state with the requested changes and passes it to the Model. The View subscribes to these state changes and updates itself reactively.
 
