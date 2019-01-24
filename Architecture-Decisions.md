@@ -15,6 +15,12 @@ Our architecture should:
 
 ---
 
+# Special Concerns
+
+As a browser, Fenix will need to interface with the Android Components and the GeckoView rendering engine. This means any architecture we choose must not require that all components of the app are implemented similarly. Also, our application state will need to synchronize with the engine’s state as the two will not always be in perfect sync due to hidden internals.
+
+---
+
 # Component Architecture
 
 ## Context
