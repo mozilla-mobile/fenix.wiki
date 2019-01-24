@@ -6,7 +6,7 @@ These are some of the major architecture decisions we've made so far in Fenix. [
 
 ## Context
 
-A/B testing of layout and UX is a fundamental necessity of Fenix. We have a lot of hypotheses needing validation and actual usage data about what might make a browser better and acquire and retain more users. A lot of questionable decisions have been made in older mobile browsers that do not seem ideal for mobile devices, but we need data to tell us if our assumptions are correct.
+A/B testing of layout and UX is a fundamental necessity of Fenix. We have a lot of hypotheses needing validation and actual usage data about what might make a browser better to acquire and retain more users. A lot of questionable decisions have been made in older mobile browsers that do not seem ideal for mobile devices, but we need data to tell us if our assumptions are correct.
 
 ## Decision
 
@@ -23,4 +23,36 @@ Here are some videos of Juliano Moraes of Netflix describing their architecture:
 [DroidCon SF part 2 video](https://www.youtube.com/watch?v=1cWwfh_5ZQs)
 
 Here's a [sample repository](https://github.com/julianomoraes/componentizationArch) demonstrating in a very simple form how it functions.
+
+## Consequences
+
+We will package the UI into components which are reusable and can be remixed for A/B layout tests.
+
+We will keep all UI/UX code out of activities and fragments to obey the [Single Responsibility Principle](https://blog.cleancoder.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html). These classes will exist to handle OS business logic and to bind components.
+
+---
+
+# Localized, MVI (Model-View-Intent) Unidirectional Architecture
+
+## Context
+
+Race conditions are the bane of Android apps everywhere. They often happen because multiple systems cannot agree about state.
+
+## Decision
+
+The best solution is to have all state changes flow in a functional, reactive manner out from a single source of truth with careful thread locking as required.
+
+Within each component, we'd like state changes to occur in a cycle. The user interface's contents are rendered by presenting an initial ViewState to the screen. When the user interacts with the app, a Change object is passed to a state reducer. The reducer function copies the current, immutable state with the requested changes and passes it to the Model. The View subscribes to the state changes and updates itself.
+
+In this manner, the UX of the app only flows in a single direction from a source of truth. Because all changes happen in a serialized RxKotlin Observable, they will be applied in the order they happen.
+
+However, unlike some MVI architectures, we will not focus on keeping a global ViewState that encompasses all state. There are times when we want OS calls, NDK calls, and third party component calls to be the source of truth. Rather than trying to make a single ViewState that contains all state, we'll be able to observe a merged observable of all actions and state changes. This will be invaluable for debugging the app.
+
+## Consequences
+
+We will experiment with writing new components using MVI unidirectional principles. We will need to take care when passing data between components that we do not override a more authoritative source of truth.
+
+Because all changes can be represented by a single, merged and serialized Observable or Flowable, we should be able to use this for debugging. All ViewStates, Changes, and Actions/Intents will be easily loggable.
+
+---
 
