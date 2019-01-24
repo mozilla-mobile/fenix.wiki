@@ -2,6 +2,12 @@ These are some of the major architecture decisions we've made so far in Fenix. [
 
 ---
 
+# Overview
+
+Several apps have suffered from insufficient attention to appropriate Android application architecture. This leads to spaghetti code, God objects, and leaky abstractions that make testing and maintaining our apps significantly more costly and challenging.
+
+---
+
 # Goals
 
 Our architecture should:
