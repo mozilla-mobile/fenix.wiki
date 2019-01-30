@@ -1,7 +1,7 @@
 If you want to reduce your PR turn-around time, I'd recommend adding a
 pre-push hook: this script will stop a push if the unit tests or linters
-fail, finding the failures before it hits TaskCluster (which takes
-forever to dig through the logs):
+fail, finding the failures before it gets caught later in the process
+(thereby slowing you down):
 ```sh
 #!/bin/sh
 
