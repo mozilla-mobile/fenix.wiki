@@ -23,4 +23,4 @@ To use it:
 
 And it will run before pushes. Notes:
 - Run `git push ... --no-verify` to push without making the check
-- It takes ~30 seconds to run. If you think this hook takes too long, you can remove the unit test line and it becomes almost instant.
+- It may take awhile to run. If you think this hook takes too long, you can remove the unit test line and it becomes almost instant.
