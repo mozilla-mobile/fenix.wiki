@@ -33,6 +33,7 @@ How do you know what Meta Eng or UX issues belong to what milestone, use this bo
 - A demo is suggested at the end of the second milestone sprint
 
 ## Open Questions
-- should we continue to use MVP board (projects)?
-- should we move to numeric estimates via Zenhub
-- 
+- should we continue to use MVP board (projects)? Yes
+- should we move to numeric estimates via Zenhub? 
+* Numeric estimates will be applied to all issues and metas (for an accurate burndown)
+* Size labels will only apply to engineering work (to help with sprint planning)
