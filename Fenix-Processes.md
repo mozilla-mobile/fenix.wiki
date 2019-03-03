@@ -2,7 +2,7 @@
 The Fenix team uses the ZenHub add-on to manage their project. Zenhub overlays additional useful features to the regular Github UI. It allows us to use Epics, estimates (by numbers) and allows to add dependencies and blockers. The tool also works cross-repos making it easy to cross-reference issues as well as assign epics to issues that might rely on other teams and repos. 
 This browser add-on tool, when used properly can help, provide a detailed view on progress and remaining work streams and dependencies.
 
-**We ask everyone who works in this repo to install the [browser add-on](https://www.zenhub.com/extension)**
+**We ask everyone who works in this repo to install the [browser add-on](https://www.zenhub.com/extension)**.
 
 ## Triage
 - Review incoming [issues](https://github.com/mozilla-mobile/fenix/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone) that have not been assigned to a Github Milestone.
@@ -31,6 +31,9 @@ How do you know what Meta Eng or UX issues belong to what milestone, use this bo
 - Milestones cover 2 2-week sprints for the APT team, and 4 1-week sprints for the A/C team.
 - The milestone description should include the main purpose and goal of the milestone and what high-level features and functionality should be delivered at the end
 - A demo is suggested at the end of the second milestone sprint
+
+## Templates
+- Use [Epic templates](https://github.com/mozilla-mobile/fenix/issues/new?template=--epic.md) for creating meta feature issues
 
 ## Open Questions
 - should we continue to use MVP board (projects)? Yes
