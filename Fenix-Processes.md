@@ -5,17 +5,34 @@ This browser add-on tool, when used properly can help, provide a detailed view o
 **We ask everyone who works in this repo to install the [browser add-on](https://www.zenhub.com/extension)**.
 
 ## Triage
-- Review incoming [issues](https://github.com/mozilla-mobile/fenix/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone) that have not been assigned to a Github Milestone.
-- During triage, issues will stay either in the list because more info / follow-up is needed, or the ticket will be assigned a milestone, prioritized and sized (where possible). The issue can land in the current sprint if it's a P0 bug, or can be moved into a sprint milestone or goes into another milestone.
+*During Triage meetings, review all new issues (bugs and enhancement requests) to determine whether they should be addressed in MVP or added to backlog:
+* Add priority (P1/P2 consider for MVP. P3 pushout)
+* Move bugs to Bugs milestone. 
+* After triage, Product Team reviews all of the P1/P2 enhancement request items, and:
+* Make into User story (set as an Epic and provide User Story details in preparation for backlog grooming).
+* Assign to MVP backlog as appropriate.
 
 ## Sprint Planning
-- Friday at the end of every 2 week sprint
-- Fill up upcoming sprint milestone with UX and Eng issues that are "ready" to be picked up. That means they need to be sized, have all the information / user stories necessary, an assignee (if possible), and the assumption that assigned UX and Eng resource will actively work on Eng tickets together (UX to provide feedback and assets where needed).
-- We will pick issues from both backlogs (UX and Eng) to make sure all work is being tracked
+### Sprint pre-planning:
+* Build sprint plan based on what is ready (UX/dependencies), priority, and complexity.
+* Add selected user stories to sprint milestone up to capacity.
+
+### During Sprint Planning:
+* Review all stories/bugs assigned to sprint to make sure there are no open questions.
+* Size stories as needed.
+* Create engineering tasks for each story in sprint.
 
 ## Backlog Grooming
-- Friday at the half-way point of each sprint 
-- Go through UX and Eng backlog individually, discuss completeness of issue, questions etc. before running sizing poker on issue
+* During Backlog Grooming, review and size all user stories assigned to an MVP Backlog that have not been sized.
+
+## During Sprint
+* 1. Engineers will label stories as “in progress” as they work begin work on them, and assign story to themselves.
+1. * IF a user story has a UX component that needs review, when it is ready for review, engineer will label story as “UX Review Needed”, and will @mention the designer in the user story.
+1. * Engineers will label stories as “QA needed” when the ticket is ready to be tested.
+1. * QA will label the story as “QA verified” and close the ticket (which will move it to the “Done” column).
+1. * If a ticket becomes blocked, engineers will label it “blocked” and remove the “in progress” label if applicable.
+1. * Engineers will remove the “blocked” label and re-apply the appropriate label (“in progress,” “QA needed”).
+
 
 ## Github Milestones
 - UX Backlog: UX and product make sure this backlog stays up-to-date and complete. It's prioritized by P* labels and organized in a list (highest priority at the top). UX/product should only move an issue into a sprint if the UX task has been t-shirt sized, and assigned to a designer. User story/What/Acceptance criteria should be filled out by either PM or UX.
