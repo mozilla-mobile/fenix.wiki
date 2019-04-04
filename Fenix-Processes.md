@@ -4,6 +4,8 @@ This browser add-on tool, when used properly can help, provide a detailed view o
 
 **We ask everyone who works in this repo to install the [browser add-on](https://www.zenhub.com/extension)**.
 
+[Link to Process Doc & Flowchart](https://docs.google.com/document/d/1w_6G4uCfQjyBh0ilQZKz3G-0IvBhzExlg80kaJrBA3c/)
+
 ## Triage
 * During Triage meetings, review all new issues (bugs and enhancement requests) to determine whether they should be addressed in MVP or added to backlog:
 * Add priority (P1/P2 consider for MVP. P3 pushout)
