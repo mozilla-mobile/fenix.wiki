@@ -26,12 +26,12 @@ This browser add-on tool, when used properly can help, provide a detailed view o
 * During Backlog Grooming, review and size all user stories assigned to an MVP Backlog that have not been sized.
 
 ## During Sprint
-* 1. Engineers will label stories as “in progress” as they work begin work on them, and assign story to themselves.
-1. * IF a user story has a UX component that needs review, when it is ready for review, engineer will label story as “UX Review Needed”, and will @mention the designer in the user story.
-1. * Engineers will label stories as “QA needed” when the ticket is ready to be tested.
-1. * QA will label the story as “QA verified” and close the ticket (which will move it to the “Done” column).
-1. * If a ticket becomes blocked, engineers will label it “blocked” and remove the “in progress” label if applicable.
-1. * Engineers will remove the “blocked” label and re-apply the appropriate label (“in progress,” “QA needed”).
+* Engineers will label stories as “in progress” as they work begin work on them, and assign story to themselves.
+* IF a user story has a UX component that needs review, when it is ready for review, engineer will label story as “UX Review Needed”, and will @mention the designer in the user story.
+* Engineers will label stories as “QA needed” when the ticket is ready to be tested.
+* QA will label the story as “QA verified” and close the ticket (which will move it to the “Done” column).
+* If a ticket becomes blocked, engineers will label it “blocked” and remove the “in progress” label if applicable.
+* Engineers will remove the “blocked” label and re-apply the appropriate label (“in progress,” “QA needed”).
 
 
 ## Github Milestones
