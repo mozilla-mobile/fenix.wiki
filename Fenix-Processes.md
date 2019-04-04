@@ -5,7 +5,7 @@ This browser add-on tool, when used properly can help, provide a detailed view o
 **We ask everyone who works in this repo to install the [browser add-on](https://www.zenhub.com/extension)**.
 
 ## Triage
-*During Triage meetings, review all new issues (bugs and enhancement requests) to determine whether they should be addressed in MVP or added to backlog:
+* During Triage meetings, review all new issues (bugs and enhancement requests) to determine whether they should be addressed in MVP or added to backlog:
 * Add priority (P1/P2 consider for MVP. P3 pushout)
 * Move bugs to Bugs milestone. 
 * After triage, Product Team reviews all of the P1/P2 enhancement request items, and:
