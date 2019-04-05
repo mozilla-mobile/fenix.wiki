@@ -52,10 +52,9 @@ How do you know what Meta Eng or UX issues belong to what milestone, use this bo
 - A demo is suggested at the end of the second milestone sprint
 
 ## Templates
-- Use [Epic templates](https://github.com/mozilla-mobile/fenix/issues/new?template=--epic.md) for creating meta feature issues
+- We've created templates for new issues with instruction on how to fill them out based on their request/nature [here](https://github.com/mozilla-mobile/fenix/issues/new/choose)
+
 
 ## Open Questions
-- should we continue to use MVP board (projects)? Yes
-- should we move to numeric estimates via Zenhub? 
 * Numeric estimates will be applied to all issues and metas (for an accurate burndown)
 * Size labels will only apply to engineering work (to help with sprint planning)
