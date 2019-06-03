@@ -6,6 +6,8 @@ _This document describes our release process._
 
 TODO Describe how we create a major release branch. What is the naming. What are the git operations. Who is responsible. Do we use GitHub releases? How do we pin dependencies? What needs to happen on the release branch?
 
+- What happens to strings / l10n
+
 ## Creating a new Minor Release
 
 TODO Same questions as above ...
