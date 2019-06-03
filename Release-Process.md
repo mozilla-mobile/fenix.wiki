@@ -23,6 +23,16 @@ Assuming releases are pushed to the beta track on the Play Store, how do we inst
 
 (Note we just use the beta track as a buffer - this is not a "Beta Channel")
 
+What things do we want to verify:
+
+- Crash reporting?
+- Leanplum?
+- Sentry?
+- Glean?
+- Adjust?
+
+(For Firefox iOS we had a script that would take the `.IPA` file and look at the actual values injected for API keys and settings - this saved us a couple of times when unexpected values were put in)
+
 # Promoting a release from the Beta track to the Release track
 
 Who is responsible for promoting a new release from Beta to Release.
