@@ -4,11 +4,11 @@ _This document describes our release process._
 
 ## Creating a new Major Release
 
-TODO Describe how we create a major release branch. What is the naming. Who is responsible.
+TODO Describe how we create a major release branch. What is the naming. What are the git operations. Who is responsible. Do we use GitHub releases? How do we pin dependencies? What needs to happen on the release branch?
 
 ## Creating a new Minor Release
 
-TODO Describe how we create a major release branch. What is the naming. Who is responsible.
+TODO Same questions as above ...
 
 # Uploading a new release to the Google Play Store
 
