@@ -1,0 +1,26 @@
+_This document describes our release process._
+
+# Creating a Release in Git
+
+## Creating a new Major Release
+
+TODO Describe how we create a major release branch. What is the naming. Who is responsible.
+
+## Creating a new Minor Release
+
+TODO Describe how we create a major release branch. What is the naming. Who is responsible.
+
+# Uploading a new release to the Google Play Store
+
+- Is there a button to push or does this happen upon release creation in git?
+- Who is responsible for this process?
+
+# Verifying a Release
+
+Assuming releases are pushed to the beta track on the Play Store, how do we install those, who installs those and what are the steps we take to verify that this is a good build to ship?
+
+(Note we just use the beta track as a buffer - this is not a "Beta Channel")
+
+# Promoting a release from the Beta track to the Release track
+
+Who is responsible for promoting a new release from Beta to Release.
