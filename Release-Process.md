@@ -30,6 +30,7 @@ What things do we want to verify:
 - Sentry?
 - Glean?
 - Adjust?
+- Included locales?
 
 (For Firefox iOS we had a script that would take the `.IPA` file and look at the actual values injected for API keys and settings - this saved us a couple of times when unexpected values were put in)
 
