@@ -1,4 +1,4 @@
-_This document describes our release process._
+_This document describes our release process. This is our Minimal Viable Process for 1.0 and will change over time to accommodate our different channels._
 
 # Creating a Release in Git
 
