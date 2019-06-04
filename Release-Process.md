@@ -32,25 +32,27 @@ This "tag version" should follow the following format: `1.0.0-beta.0` for beta r
 To follow the release build in Taskcluster:
 1. Go to [the Fenix repository](https://github.com/mozilla-mobile/fenix)
 2. Click on the "commits" button (underneath "Code" in the top-left)
-3. There should be a yellow circle in the top row, right to the right of the "$user commited $time ago" text
+3. There should be a yellow circle in the top row, right to the right of the "`user` commited `time` ago" text
 4. Click on that yellow circle, then click on "Details" for "Taskcluster (release)"
 5. You should see the "Task Group" for the build. Once all these are green, then there should be a new APK in the `internal` track for Fenix on the Google Play Store
 
 TODO 
 * [x] Describe how we create a major release branch. (described above)
 * [x] What is the naming. (described above)
-* [x] What are the git operations. (non/described above)
+* [x] What are the git operations. (none/described above)
 * [ ] Who is responsible. 
 * [x] Do we use GitHub releases? (yes, described above)
 * [ ] How do we pin dependencies? 
 * [x] What needs to happen on the release branch? (there is no release branch, just a tag)
 
 - What happens to strings / l10n
+
 [releng] I don't believe that we handle internationalization yet
 
 ## Creating a new Minor Release
 
 TODO Same questions as above ...
+
 [releng] Should be the same as creating a major version, but just with a different tag name.
 
 # Uploading a new release to the Google Play Store
@@ -62,6 +64,7 @@ TODO
 # Verifying a Release
 
 Assuming releases are pushed to the `internal` track on the Play Store, how do we install those, who installs those and what are the steps we take to verify that this is a good build to ship?
+
 [releng] You should be able to access the uploaded APK via the Play Store, so long as your user has access to the `internal` track
 
 What things do we want to verify:
