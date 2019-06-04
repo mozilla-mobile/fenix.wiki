@@ -37,13 +37,13 @@ To follow the release build in Taskcluster:
 5. You should see the "Task Group" for the build. Once all these are green, then there should be a new APK in the `internal` track for Fenix on the Google Play Store
 
 TODO 
-* [x] Describe how we create a major release branch. (described above)
+* [ ] Describe how we create a major release branch.
 * [x] What is the naming. (described above)
 * [x] What are the git operations. (none/described above)
 * [ ] Who is responsible. 
 * [x] Do we use GitHub releases? (yes, described above)
 * [ ] How do we pin dependencies? 
-* [x] What needs to happen on the release branch? (there is no release branch, just a tag)
+* [ ] What needs to happen on the release branch?
 
 - What happens to strings / l10n
 
