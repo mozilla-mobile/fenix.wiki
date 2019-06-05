@@ -18,7 +18,7 @@ v1.0.0-beta.0
  | |
  | \- the minor version
  |
- |- the major version
+ \- the major version
 ```
 
 1. Go to [the Fenix repository](https://github.com/mozilla-mobile/fenix)
