@@ -7,7 +7,9 @@ _This document describes our release process. This is our Minimal Viable Process
 To start the release process for a new version of Fenix, a Github Release will need to be created.
 The "tag version" is the most important property, since it defines whether the release is for `beta` or `production`. Additionally, the "tag version" is what users see as the Fenix version.
 
-This "tag version" should follow the following format: `v1.0.0-beta.0` for beta releases, and `v1.0.0` for production releases.
+This "tag version" should follow one of the following formats:
+* `v1.0.0-beta.0` for beta releases
+* `v1.0.0` (or `v1.0.0-rc.0`) for production releases.
 
 ```
 v1.0.0-beta.0
