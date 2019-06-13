@@ -10,5 +10,4 @@ When a user has "Telemetry" enabled under Data Choices in the browser settings, 
 
 ***
 
-Also see here for details on Adjust usage in product: 
-https://github.com/mozilla-mobile/fenix/wiki/Adjust-Usage
+Also see [here](https://github.com/mozilla-mobile/fenix/wiki/Adjust-Usage) for details on Adjust usage in Firefox Preview.
