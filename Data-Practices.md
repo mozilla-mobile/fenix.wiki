@@ -6,7 +6,7 @@ When a user has "Telemetry" enabled under Data Choices in the browser settings, 
 
 [Here](https://github.com/mozilla-mobile/fenix/blob/master/docs/metrics.md) is a list of Event Pings, Metrics Pings, and Activation Pings.
 
-**Sending telemetry can be disabled by turning the Telemetry toggle off under Data Choices.**
+**User can disable telemetry by turning the Telemetry toggle off under Data Choices.**
 
 
 ***
