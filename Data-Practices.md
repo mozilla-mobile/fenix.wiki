@@ -17,3 +17,5 @@ See [here](https://github.com/mozilla-mobile/fenix/wiki/Adjust-Usage) for detail
 ***
 
 ### LeanPlum
+
+See [here](https://github.com/mozilla-mobile/fenix/blob/master/docs/mma.md) for details on Leanplum usage in Firefox Preview.
