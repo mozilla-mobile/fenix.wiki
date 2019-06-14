@@ -19,3 +19,9 @@ See [here](https://github.com/mozilla-mobile/fenix/wiki/Adjust-Usage) for detail
 ### LeanPlum
 
 See [here](https://github.com/mozilla-mobile/fenix/blob/master/docs/mma.md) for details on Leanplum usage in Firefox Preview.
+
+***
+
+### Sentry
+
+Sentry collects a stack trace for each crash in Fenix. If the user has "Telemetry" enabled under Data Choices in the browser settings, then Sentry collects breadcrumbs containing the name of each Android Fragment in the app. This helps an engineer diagnose the cause of the crash by seeing the internal names of screens visited before the crash occurred, i.e. Browser, Search, Home, etc. No information is stored about any arguments passed to any Fragments.
