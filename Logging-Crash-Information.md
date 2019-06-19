@@ -4,11 +4,11 @@ To get information about a crash you will need an Android device that reproduces
 
 ## Configuring your phone
 * Enable Developer Mode 
-** On stock Android open the Android Settings and use the search at the top to find `build number` 
-** Tap the build number 7 times 
-** For other devices use your favorite search engine or YouTube to find steps for your device.
+  * On stock Android open the Android Settings and use the search at the top to find `build number` 
+  * Tap the build number 7 times 
+  * For other devices use your favorite search engine or YouTube to find steps for your device.
 * Enable Android USB debugging
-** On stock Android Open the Android Settings and use the search at the top to find `USB debugging` and enable it
+  * On stock Android Open the Android Settings and use the search at the top to find `USB debugging` and enable it
 * Connect your device to the computer using a USB cable
 
 ## Downloading the Android SDK Platform tools
