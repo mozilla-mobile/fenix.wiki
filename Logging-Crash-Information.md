@@ -26,11 +26,12 @@ To get information about a crash you will need an Android device that reproduces
 * Open a command prompt or terminal and change to the directory to the platform tools directory that was extracted
 * On Windows run `adb logcat -v time` on macOS and Linux run `./adb logcat -v time`
 * Reproduce the crash
+* Submit the crash report(s)
 * Unplug the device
-* copy all the information in the terminal to a plain text document
-* Use https://gist.github.com/ to save the logcat information
+* Copy all the information in the terminal
+* Paste the information into a Gist https://gist.github.com/ and save logcat information
 * Add the Gist URL to the issue for the crash
 
 ## Optional Cleanup
 * It is recommended to disable USB debugging once you are done collecting this information
-* You can remove the Android SDK Platform tools by deleting the folders and zip files
+* You can remove the Android SDK Platform tools by deleting the folders and zip file
