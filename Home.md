@@ -1,6 +1,6 @@
 # Firefox Preview (Fenix Project)
 
-> Firefox Preview is an early version of Mozilla's new experimental Firefox browser for Android. Powered by GeckoView and built on Android Components, Firefox Preview is a pilot for early adopters, developers, and anyone who wants to help make a better, more private Firefox for Android.
+Firefox Preview is an early version of Mozilla's new experimental Firefox browser for Android. Powered by GeckoView and built on Android Components, Firefox Preview is a pilot for early adopters, developers, and anyone who wants to help make a better, more private Firefox for Android.
 
 Firefox Preview is the first step in building a better mobile browser: one that’s faster, more secure and more independent than any mobile Firefox browser before it. It will combine the speed, privacy, control, and easy-to-use features you have come to expect from Firefox.
 
