@@ -1,1 +1,27 @@
--
+# Firefox Preview (Fenix Project)
+
+> Firefox Preview is an early version of Mozilla's new experimental Firefox browser for Android. Powered by GeckoView and built on Android Components, Firefox Preview is a pilot for early adopters, developers, and anyone who wants to help make a better, more private Firefox for Android.
+
+Firefox Preview is the first step in building a better mobile browser: one that’s faster, more secure and more independent than any mobile Firefox browser before it. It will combine the speed, privacy, control, and easy-to-use features you have come to expect from Firefox.
+
+*Don't see what you're looking for? Check out our shared docs: https://github.com/mozilla-mobile/shared-docs.*
+
+## User support
+
+* Support articles: https://support.mozilla.org/en-US/products/firefox-preview
+* Support forum: https://support.mozilla.org/en-US/questions/firefox-preview
+
+## Download
+
+* Google Play - https://play.google.com/store/apps/details?id=org.mozilla.fenix
+* APKs: https://github.com/mozilla-mobile/fenix/releases
+
+## Contribute
+
+* [Contributing (Writing code, translating the app, testing the app)](https://github.com/mozilla-mobile/shared-docs/blob/master/android/CONTRIBUTING.md)
+* [List of good first issues for new contributors](https://github.com/mozilla-mobile/fenix/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22+)
+* [Mozilla Community Participation Guidelines](https://www.mozilla.org/en-US/about/governance/policies/participation/)
+
+## Communication
+* External: Send us an email to the Fenix mailing list: firefox-preview-feedback@mozilla.com 
+* Internal: Find us on slack #Fenix 
