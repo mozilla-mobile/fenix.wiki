@@ -13,7 +13,7 @@ Firefox Preview is the first step in building a better mobile browser: one thatâ
 
 ## Download
 
-* Google Play - https://play.google.com/store/apps/details?id=org.mozilla.fenix
+* Google Play: https://play.google.com/store/apps/details?id=org.mozilla.fenix
 * APKs: https://github.com/mozilla-mobile/fenix/releases
 
 ## Contribute
