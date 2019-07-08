@@ -1,0 +1,86 @@
+# Fenix Triage
+
+## Process
+
+### Phase 1 (Asynchronous)
+Between group triage meetings the engineering team will take a “first pass” at the list to quickly triage all the low hanging fruit. Bubbling up items that need further cross-functional discussion to the “Group Triage” phase using the `needs:group-triage` label.
+
+
+### Phase 2 (Group Triage)
+This is our regularly scheduled triage meeting. This potentially includes members of the UX, GeckoView or A-C team. We want to respect everyone’s time by only discussing the items that are bubbled up to this group.
+
+—-
+
+## How do we triage an issue?
+During triage we want to make sure we understand every new issue that is coming in and add enough information to these issues so that we can decide which ones to work on in the next sprint.
+
+### Is the issue a feature request?
+If the feature request is a duplicate, link the original issue and close as a dup.
+If it is a new feature request, assign the `FeatureRequest` and `needs:feature-triage` label.
+
+### Is the issue a bug?
+We assign a priority to bugs. No priority is also valid, which means the bug is not actionable or needs to be part of a different process.
+We close issues that are not actionable, or are duplicates of an existing issue.
+We add labels to help categorize the issue. Making it easier to create smaller views into our issue list. 
+
+## Labels we use
+### Type
+We want to categorize the issue
+
+* Crash - if the issue is a crash
+* Bug - if the issue is a bug
+* Feature Request - if the issue is a feature request
+
+### Feature area
+We have a collection of labels prefixed with `Feature:`. This helps narrow down which component(s) an issue impacts.
+
+Some examples are:
+
+* Feature:Awesomebar
+* Feature:Search
+* Feature:Settings
+
+### Priorities
+We four priority labels which are described as:
+
+* `P1` - Current sprint
+* `P2` - Upcoming release
+* `P3` - Some future sprint
+* `P5` - Never, but will accept a patch
+
+#### How to decide on a priority:
+
+##### Is it a crash?
+* Is it high frequency?  `P2`
+* Is it low frequency or an edge case? `P3`
+
+##### Is it a bug?
+* Is the feature or product unusable because of this bug?  `P2`
+* Is this a regression found by QA? `P2`
+* Is it an edge case? `P3`
+* Is this an existing bug in production? `P3`
+
+
+### Severity
+We have three levels to communicate how severe an issue is:
+
+* `S1` - Issue impacts usage of Fenix for a large population of users
+* `S2` - Issue is easily reproduced by large population but doesn’t affect usage
+* `S3` - Issue is an edge case
+
+## Handing a bug over to other teams
+If a bug is not actionable before another team has looked at it, add one of the following labels AND @mention an appropriate person to triage for their team:
+
+* `needs:ac`
+* `needs:eng`
+* `needs:as`
+* `needs:qa`
+* `needs:str`
+* `needs:ux`
+* `needs:review`
+* `needs:sumo`
+* `needs:strings`
+* `needs:product`
+* `needs:feature-triage`
+* `needs:group-triage`
+
