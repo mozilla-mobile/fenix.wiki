@@ -9,8 +9,6 @@ Between group triage meetings the engineering team will take a “first pass” 
 ### Phase 2 (Group Triage)
 This is our regularly scheduled triage meeting. This potentially includes members of the UX, GeckoView or A-C team. We want to respect everyone’s time by only discussing the items that are bubbled up to this group.
 
-—-
-
 ## How do we triage an issue?
 During triage we want to make sure we understand every new issue that is coming in and add enough information to these issues so that we can decide which ones to work on in the next sprint.
 
