@@ -20,8 +20,8 @@
 ### **UX**
 - PM will engage the UX team for consultation, prioritization, and hand off. Feature that require UX work will have a `needs:ux` label.
 - UX will follow a feasibility, design, and review process that involves collaboration with Fenix Product and Engineering, as well as UX teams across other products in the organization.
-- In progress UX work will be tracked on the in **design column** in the **Fenix Sprint Kanban**.
-- Once UX mocks are ready for hand-off to engineering, they are added to the Github issue, and the issue will move to the **Prioritized Backlog** column in the **Fenix Sprint Kanban**.
+- In progress UX work will be tracked on the **in design** column in the [**Fenix Sprint Kanban**](https://github.com/mozilla-mobile/fenix/projects/9#card-20095725).
+- Once UX mocks are ready for hand-off to engineering, they are added to the Github issue, 'needs:ux` label is removed, and the issue will move to the **Prioritized Backlog** column in the **Fenix Sprint Kanban**.
 
 ### **Backlog Grooming**
 - PM will ensure the issues on the **Prioritized Backlog** column all have designs, user stories, and acceptance criteria. 
