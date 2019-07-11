@@ -11,14 +11,14 @@
 ### **Prioritization**
 - Features being considered for the upcoming quarter will move to a Feature Backlog Project Board for the current quarter, such as [this one.](https://github.com/mozilla-mobile/fenix/projects/19) and get a priority label.
 - Prioritization will be guided by by market research, user studies, user feedback/reviews, aligning user experience across platforms, our commitment to user privacy, and filling in key feature gaps. 
-- Features will not have P priorities to avoid confusion - since priority for features and bugs are defined differently. Feature priority will be set through Must/Should/Could labels, and they apply to the quarter not the sprint.
-**Must**: Features that the team has committed to delivering in the current quarter. 
-**Should**: Features that are important to focus on next, and could address feature gaps, user feedback, new market differentiation, user research, etc.
-**Could**: Nice to haves for the quarter (may be a higher priority for next quarter) based on capacity. 
+- Feature priority will be set through Must/Should/Could labels and they apply to the quarter not the sprint:
+* **Must**: Features that the team has committed to delivering in the current quarter. 
+* **Should**: Features that are important to focus on next, and could address feature gaps, user feedback, new market differentiation, user research, etc.
+* **Could**: Nice to haves for the quarter (may be a higher priority for next quarter) based on capacity. 
+- PM will create user stories and acceptance criteria for all prioritized features. For larger or completely new features, PM will also create a feature brief.
 
 ### **Product & UX**
-- PM will create user stories and acceptance criteria for all prioritized features. For larger or completely new features, PM will also create a feature brief.
-- PM will then engage the UX team for consultation, prioritization, and hand off.
+- PM will engage the UX team for consultation, prioritization, and hand off.
 - UX will follow a feasibility, design, and review process that involves collaboration with UX teams across other products, as well as with Fenix Product and Engineering.
 - In progress UX work will be tracked on the **Fenix Sprint Kanban**.
 - Once UX mocks are ready for hand-off to engineering, they are added to the Github issue, and the issue will move to the **Prioritized Backlog** column on the **Fenix Sprint Kanban**
