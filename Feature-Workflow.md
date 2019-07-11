@@ -1,7 +1,7 @@
 # High-Level Steps
 
-|Feature Request|➡️|Prioritization|➡️|Product & UX|➡️|Backlog Grooming|➡️|Sprint|➡️|QA|
-|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
+|Feature Request| ➡️ |Prioritization| ➡️ |Product & UX| ➡️ |Backlog Grooming| ➡️ |Sprint| ➡️ |QA|
+
 
 ### **Feature Request**
 - A Feature request is submitted (by anyone).
