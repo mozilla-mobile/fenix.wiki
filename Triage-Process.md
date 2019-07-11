@@ -14,7 +14,7 @@ During triage we want to make sure we understand every new issue that is coming 
 
 ### Is the issue a feature request?
 If the feature request is a duplicate, link the original issue and close as a dup.
-If it is a new feature request, assign the `🌟 feature request` label. This will allow PM's to then triage into the appropriate `must` `could` or `should` tag.
+If it is a new feature request, assign the `🌟 feature request` label. This will allow PM's to then triage into the appropriate `must` `could` or `should` tag (pulled from [this list](https://github.com/mozilla-mobile/fenix/issues?q=is%3Aissue+is%3Aopen+label%3A%22%F0%9F%8C%9F+feature+request%22+-label%3Amust+-label%3Acould+-label%3Ashould)).
 
 ### Is the issue a bug?
 We assign a priority to bugs. No priority is also valid, which means the bug is not actionable or needs to be part of a different process.
