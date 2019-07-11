@@ -3,15 +3,18 @@
 |Feature Request| ➡️ |Prioritization| ➡️ |Product Brief/User Story| ➡️ |UX Design| ➡️ |Backlog Grooming| ➡️ |Sprint| ➡️ |QA| ➡️ |Done|
 |------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
 
-**Feature Request**
-- A Feature Request is submitted (by PM/UX/Eng or anyone)
-- Triaged and assigned a feature label and moved to [Feature Backlog](https://github.com/mozilla-mobile/fenix/milestone/14)
+# **Feature Request**
+- A Feature request is submitted (by anyone).
+- Feature request is triaged and assigned the appropriate feature label and moved to [Feature Backlog](https://github.com/mozilla-mobile/fenix/milestone/14)
 - PM will regularly review feature ideas and requests, and assess feature value based on user/market need in order to prioritize and plan ahead.
 
-**Prioritization**
-- Features that are assigned a priority for the upcoming quarter will move to a Feature Backlog Project Board for the current quarter, such as [this one.](https://github.com/mozilla-mobile/fenix/projects/19).
+### **Prioritization**
+- Features being considered for the upcoming quarter will move to a Feature Backlog Project Board for the current quarter, such as [this one.](https://github.com/mozilla-mobile/fenix/projects/19) and get a priority label.
 - Prioritization will be guided by by market research, user studies, user feedback/reviews, aligning user experience across platforms, our commitment to user privacy, and filling in key feature gaps. 
 - Features will not have P priorities to avoid confusion - since priority for features and bugs are defined differently. Feature priority will be set through Must/Should/Could labels, and they apply to the quarter not the sprint.
+**Must**: Features that the team has committed to delivering in the current quarter. 
+**Should**: Features that are important to focus on next, and could address feature gaps, user feedback, new market differentiation, user research, etc.
+**Could**: Nice to haves for the quarter (may be a higher priority for next quarter) based on capacity. 
 
 **Product Brief/User Story**
 - PM will create user stories and acceptance criteria for all prioritized features. For larger or completely new features, PM will also create a feature brief.
