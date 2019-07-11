@@ -14,7 +14,7 @@ During triage we want to make sure we understand every new issue that is coming 
 
 ### Is the issue a feature request?
 If the feature request is a duplicate, link the original issue and close as a dup.
-If it is a new feature request, assign the `🌟 feature request` label.
+If it is a new feature request, assign the `🌟 feature request` label. This will allow PM's to then triage into the appropriate `must` `could` or `should` tag.
 
 ### Is the issue a bug?
 We assign a priority to bugs. No priority is also valid, which means the bug is not actionable or needs to be part of a different process.
