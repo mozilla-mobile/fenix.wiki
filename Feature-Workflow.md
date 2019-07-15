@@ -1,6 +1,6 @@
 # High-Level Steps
 
-|Feature Request| ➡️ |Prioritization| ➡️ |UX| ➡️ |Backlog Grooming| ➡️ |Sprint| ➡️ |QA|
+Feature Request ➡️ Prioritization ➡️ UX ➡️ Backlog Grooming ➡️ Sprint ➡️ QA
 
 
 ### **Feature Request**
@@ -25,7 +25,7 @@
 -Issues requiring strings should have a `needs:strings` label. Copy/content strategist should provide strings.
 
 ### **Backlog Grooming**
-- PM will ensure the issues on the **Prioritized Backlog** column all have designs, user stories, and acceptance criteria. Request for probes/KPIs should be reviewed and approved by a data reviewer. 
+- Prior to Backlog Grooming, PM will ensure the issues on the **Prioritized Backlog** column all have designs, user stories, and acceptance criteria. Request for probes/KPIs should be reviewed and approved by a data reviewer. 
 - During Backlog Grooming, we will review issues in **Prioritized Backlog** to make sure (1) User Stories and Acceptance Criteria are clear, (2) all remaining dependencies are called out, (3) any questions, concerns, or alternative solutions are addressed, and (4) issues that are **ready for eng** are sized. 
 
 ### **Sprint**
