@@ -5,7 +5,7 @@
 
 ### **Feature Request**
 - A Feature request is submitted (by anyone).
-- Feature request goes through triage and is assigned a `Feature:` label and moved to [Feature Backlog](https://github.com/mozilla-mobile/fenix/milestone/14)
+- Feature request goes through triage and is assigned a `Feature:` label and moved to [Feature Backlog](https://github.com/mozilla-mobile/fenix/milestone/14). The triage view may exclude the Feature Backlog milestone. 
 - PM will regularly review feature ideas and requests, and assess feature value based on user/market need in order to prioritize and [plan ahead.](https://github.com/orgs/mozilla-mobile/projects/28).
 
 ### **Prioritization**
@@ -15,19 +15,18 @@
 * `Must` Features that the team has committed to delivering in the current quarter. 
 * `Should` Features that are important to focus on next, and could address feature gaps, user feedback, new market differentiation, user research, etc.
 * `Could` Nice to haves for the quarter (may be a higher priority for next quarter) based on capacity. 
-- PM will add user stories and acceptance criteria for all prioritized features. For larger or completely new features, PM will also create a feature brief.
+- PM will create user stories and acceptance criteria for all prioritized features. For larger or completely new features, PM will also create a feature brief.
 
 ### **UX**
 - PM will engage the UX team for consultation, prioritization, and hand off. Feature that require UX work will have a `needs:ux` label.
 - UX will follow a feasibility, design, and review process that involves collaboration with Fenix Product and Engineering, as well as UX teams across other products in the organization.
 - In progress UX work will be tracked on the **In Design** column in the [**Fenix Sprint Kanban**](https://github.com/mozilla-mobile/fenix/projects/9#card-20095725).
 - Once UX mocks are ready for hand-off to engineering, they are added to the Github issue, 'needs:ux` label is removed, and the issue will move to the **Prioritized Backlog** column in the **Fenix Sprint Kanban**.
+-Issues requiring strings should have a `needs:strings` label. Copy/content strategist should provide strings.
 
 ### **Backlog Grooming**
-- PM will ensure the issues on the **Prioritized Backlog** column all have designs, user stories, and acceptance criteria. 
-- Request for probes/KPIs should be included, reviewed, and approved by a data reviewer.
-- Issues requiring strings should have a `needs:strings` label. Copy/content strategist should provide strings.
-- During Backlog Grooming, team will review all stories/bugs assigned to current sprint first to make sure there are no open questions, then issues in **Prioritized Backlog** are discussed and sized.
+- PM will ensure the issues on the **Prioritized Backlog** column all have designs, user stories, and acceptance criteria. Request for probes/KPIs should be reviewed and approved by a data reviewer. 
+- During Backlog Grooming, we will review issues in **Prioritized Backlog** to make sure (1) User Stories and Acceptance Criteria are clear, (2) all remaining dependencies are called out, (3) any questions, concerns, or alternative solutions are addressed, and (4) issues that are **ready for eng** are sized. 
 
 ### **Sprint**
 - During Sprint Planning, Fenix team will move issues from **Prioritized Backlog** to **Sprint Backlog** based on order of priority, sizing, and focus/goal of upcoming release. 
