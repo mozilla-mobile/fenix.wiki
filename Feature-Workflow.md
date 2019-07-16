@@ -6,7 +6,7 @@ Feature Request ➡️ Prioritization ➡️ UX ➡️ Backlog Grooming ➡️ S
 ### **Feature Request**
 - A Feature request is submitted (by anyone).
 - Feature request goes through triage and is assigned a `Feature:` label and moved to [Feature Backlog](https://github.com/mozilla-mobile/fenix/milestone/14). The triage view may exclude the Feature Backlog milestone. 
-- PM will regularly review feature ideas and requests, and assess feature value based on user/market need in order to prioritize and [plan ahead.](https://github.com/orgs/mozilla-mobile/projects/28).
+- PM will regularly review feature ideas and requests, and assess feature value based on user/market need in order to prioritize and [plan ahead](https://github.com/orgs/mozilla-mobile/projects/28).
 
 ### **Prioritization**
 - Features being considered for the upcoming quarter will move to a Feature Backlog Project Board for the current quarter, similar to [this one.](https://github.com/mozilla-mobile/fenix/projects/19) and get a priority label.
