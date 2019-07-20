@@ -18,7 +18,7 @@ To get information about a crash you will need an Android device that reproduces
 ## Checking that adb can see your phone and is authorized
 * Connect your device to the computer using a USB cable
 * Open a command prompt or terminal and change to the directory to the platform tools directory that was extracted
-* On Windows run the command `adb devices` on macOS and Linux run ./adb devices
+* On Windows run the command `adb devices` on macOS and Linux run `./adb devices`
 * If it returns unauthorized you will need to authorize the phone to connect to the computer by accepting the connection dialog on the phone
 
 ## Reproducing the crash
