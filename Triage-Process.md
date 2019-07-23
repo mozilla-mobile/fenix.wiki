@@ -10,7 +10,7 @@ Between group triage meetings the engineering team will take a “first pass” 
 This is our regularly scheduled triage meeting. This potentially includes members of the UX, GeckoView or A-C team. We want to respect everyone’s time by only discussing the items that are bubbled up to this group.
 
 ## How do we triage an issue?
-During triage we want to make sure we understand every new issue that is coming in and add enough information to these issues so that we can decide which ones to work on in the next sprint. Triaging should be done from [this list](https://github.com/mozilla-mobile/fenix/issues?q=is%3Aissue+is%3Aopen+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3A%22%F0%9F%8C%9F+feature+request%22+no%3Amilestone).
+During triage we want to make sure we understand every new issue that is coming in and add enough information to these issues so that we can decide which ones to work on in the next sprint. Triaging should be done from [this list](https://github.com/mozilla-mobile/fenix/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3A%22%F0%9F%8C%9F+feature+request%22+no%3Amilestone++-label%3A%22needs%3Agroup-triage%22).
 
 ### Is the issue a feature request?
 If the feature request is a duplicate, link the original issue and close as a dup.
