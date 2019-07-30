@@ -8,7 +8,8 @@ fail, finding the failures before it gets caught later in the process
 ./gradlew -q \
         ktlint \
         detekt \
-        app:assembleX86Debug
+        app:assembleX86Debug \
+        app:testX86Debug
 
 
 # Tasks omitted because they take a long time to run:
