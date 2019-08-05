@@ -29,7 +29,7 @@ Feature Request ➡️ Prioritization ➡️ UX ➡️ Backlog Grooming ➡️ S
 
 ### **Sprint**
 - Before Sprint Planning, Scrum Master will email out the capacity of the sprint, and what percentages are allocated to Feature/Bug/Eng Health.
-- We will spend up to the first 10 min of Sprint Planning going through the In Progress issues, and get a size estimate for what the remaining size is, if it needs to go into the next sprint.
+- We will spend up to the first 10 min of Sprint Planning going through the **In Progress** issues, and get a size estimate for what the remaining size is, if it needs to go into the next sprint.
 - At Sprint Planning, Fenix team will move issues from **Prioritized Feature Backlog** and **Prioritized Eng Backlog** to the **Sprint Backlog** based on order of priority, sizing, and focus/goal of upcoming release. 
 - When a new issue is picked up from the **Sprint Backlog**, it should move to the **In Progress** Column.
 - Issues for adding a new telemetry probe should be reviewed and approved by a data reviewer during the code review. 
