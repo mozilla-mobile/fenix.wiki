@@ -18,7 +18,9 @@ Feature Request ➡️ Prioritization ➡️ UX ➡️ Backlog Grooming ➡️ S
 
 ### **UX**
 - PM will engage the UX and Eng teams for consultation, and features requiring UX work will be added to the **Prioritized UX Backlog**.
-- UX team members will provide size estimates on the issues in the **Prioritized UX Backlog**. xs = a few days, s = 1 week, m = 2 weeks, l = 3 week, xl = 4 weeks
+- UX team members will provide size estimates on the issues in the **Prioritized UX Backlog**. 
+  - xs = a few days, s = 1 week, m = 2 weeks, l = 3 week, xl = 4 weeks
+  - sizing is inclusive of design work, collaboration, reviews, user research, strings - anything required to complete the work.
 - In progress UX work will be tracked on the **In Design** column in the [**Fenix Sprint Kanban**](https://github.com/mozilla-mobile/fenix/projects/9#card-20095725).
 - During the Planning meetings, UX will move issues from the **Prioritized UX Backlog** to **In Design**.
 - During the course of a sprint, UX will follow a feasibility, design, and review process that involves collaboration with Fenix Product and Engineering, as well as UX teams across other products in the organization.
