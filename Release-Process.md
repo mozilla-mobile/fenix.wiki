@@ -1,5 +1,7 @@
 _This document describes our release process. This is our Minimal Viable Process for 1.0 and will change over time to accommodate our different channels._
 
+If you're looking for the Releng Checklist, that's [here](https://github.com/mozilla-mobile/fenix/blob/master/.github/ISSUE_TEMPLATE/release_checklist.md).
+
 # Creating a Release in Git
 
 ## Creating a new Major Release
