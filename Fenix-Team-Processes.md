@@ -33,6 +33,7 @@ We have a variety of communication channels for internal dev, and best practices
 ## During Sprint
 * Engineers will label stories as “in progress” as they work begin work on them, and assign story to themselves.
 * IF a user story has a UX component that needs review, when it is ready for review, engineer will label story as “UX Review Needed”, and will @mention the designer in the user story.
+* When a PR has been merged in, the Merger will add the Milestone this code will ship in to the issue. (Careful around soft code freeze! The release may have already been cut, which affects the current milestone.)
 * Engineers will label stories as “QA needed” when the ticket is ready to be tested.
 * QA will label the story as “QA verified” and close the ticket (which will move it to the “Done” column).
 * If a ticket becomes blocked, engineers will label it “blocked” and remove the “in progress” label if applicable.
