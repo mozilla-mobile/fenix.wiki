@@ -18,7 +18,7 @@ The following links point to the latest *Fenix* (Firefox Preview) builds (Nightl
 The data migration work is tracked on the following project board:
 https://github.com/orgs/mozilla-mobile/projects/40
 
-* **2019-09-18** - The first [migration builds](https://tools.taskcluster.net/index/project.mobile.fenix.v2.fennec-production/latest) are available now. A Firefox for Android (release) installation can be replaced with them. No actual migration code is in those builds yet. The replaced build is a "clean" Fenix installation.
+* **2019-09-05** - The first [migration builds](https://tools.taskcluster.net/index/project.mobile.fenix.v2.fennec-production/latest) are available now. A Firefox for Android (release) installation can be replaced with them. No actual migration code is in those builds yet. The replaced build is a "clean" Fenix installation.
 
 # 💻 Development
 
