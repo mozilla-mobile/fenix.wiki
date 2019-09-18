@@ -4,7 +4,7 @@ Project board: https://github.com/orgs/mozilla-mobile/projects/40
 
 ⚠️ **Warning**: Replacing a _Fennec_ (Firefox for Android) installation with _Fenix_ (Firefox Preview) can (and at the time of writing this definitely **will**) result in **DATA LOSS**. Do not replace an installation of Fennec (Firefox for Android) that contains data you do not want to risk losing (e.g. open tabs, history, bookmarks, top sites, ..).
 
-The following links point to the latest *Fenix* (Firefox Preview) builds (Nightly) that are setup to **replace** a *Fennec* (Firefox for Android) release version (`org.mozilla.firefox`).
+The following links point to the latest *Fenix* (Firefox Preview) builds (Nightly; from `master`) that are setup to **replace** a *Fennec* (Firefox for Android) release version (`org.mozilla.firefox`).
 
 * [ARM64/Aarch64 devices (64 bit; Android 5+)](https://index.taskcluster.net/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/arm64-v8a/geckoBeta/target.apk)
 * [ARM devices (32 bit; Android 5+)](https://index.taskcluster.net/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/armeabi-v7a/geckoBeta/target.apk)
