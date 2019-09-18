@@ -24,7 +24,7 @@ When working on migration code it is helpful to have a local Fennec build and a 
 
 ## Fennec
 
-* Checkout the [ESR68 branch](https://hg.mozilla.org/releases/mozilla-esr68/) and setup a regular Fennec build (Follow `mach bootstrap`).
+* Checkout the [ESR68 branch](https://hg.mozilla.org/releases/mozilla-esr68/) and setup a regular Fennec build by following `mach bootstrap`. An "artifact mode" build should be sufficient for most migration work.
 
 ## Fenix
 
