@@ -64,8 +64,8 @@ In `app/build.gradle` (Not the root `build.gradle` file!) look for the `fennecPr
             applicationIdSuffix ".fennec_$USERNAME"
             debuggable true // Make this build debuggable!
             matchingFallbacks = ['debug'] // Use "debug" fallback for other dependencies.
+            signingConfig signingConfigs.debug // Use the debug signing config
             manifestPlaceholders = [
-                // [..]
                 // Replace $USERNAME with the value from your Fennec build
                 "sharedUserId": "org.mozilla.fennec_$USERNAME.sharedID"
             ]
@@ -74,4 +74,4 @@ In `app/build.gradle` (Not the root `build.gradle` file!) look for the `fennecPr
 
 Note that you only need to setup the **suffix** of the application id (Omit `org.mozilla`).
 
-Now select the `geckoBetaFennecProduction` build variant in Android Studio  and deploy it.
+Now select the `geckoBetaFennecProduction` build variant in Android Studio  and deploy it. This build should have replaced your Fennec build now.
