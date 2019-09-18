@@ -1,0 +1,31 @@
+# Testing
+
+⚠️ **Warning**: Replacing a _Fennec_ (Firefox for Android) installation with _Fenix_ (Firefox Preview) can (and at the time of writing this definitely **will**) result in **DATA LOSS**. Do not replace an installation of Fennec (Firefox for Android) that contains data you do not want to risk losing (e.g. open tabs, history, bookmarks, top sites, ..).
+
+The following links point to the latest *Fenix* (Firefox Preview) builds (Nightly) that are setup to **replace** a *Fennec* (Firefox for Android) release version (`org.mozilla.firefox`).
+
+* [ARM64/Aarch64 devices (64 bit; Android 5+)](https://index.taskcluster.net/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/arm64-v8a/geckoBeta/target.apk)
+* [ARM devices (32 bit; Android 5+)](https://index.taskcluster.net/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/armeabi-v7a/geckoBeta/target.apk)
+* [x86_64 devices (64 bit; Android 5+)](https://index.taskcluster.net/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/x86_64/geckoBeta/target.apk)
+* [x86 devices (32 bit; Android 5+)](https://index.taskcluster.net/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/x86/geckoBeta/target.apk)
+
+❌ **At this point in time you are going to lose data when replacing Fennec (Firefox for Android) with Fenix (Firefox Preview)!**
+
+# Changelog
+
+The data migration work is tracked on the following project board:
+https://github.com/orgs/mozilla-mobile/projects/40
+
+* **2019-09-18** - The first [migration builds](https://tools.taskcluster.net/index/project.mobile.fenix.v2.fennec-production/latest) are available now. A Firefox for Android (release) installation can be replaced with them. No actual migration code is in those builds yet. The replaced build is a "clean" Fenix installation.
+
+# Development
+
+When working on migration code it is helpful to have a local Fennec build and a local Fenix build that can replace the Fennec build. The following manual setup is needed to achieve that.
+
+## Fennec
+
+> TODO
+
+## Fenix
+
+> TODO
