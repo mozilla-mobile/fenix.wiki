@@ -76,6 +76,12 @@ Note that you only need to setup the **suffix** of the application id (Omit `org
 
 Now select the `geckoBetaFennecProduction` build variant in Android Studio  and deploy it. This build should have replaced your Fennec build now.
 
+## Sample browser
+
+When working on migration code that lives in the [Android Components repository](https://github.com/mozilla-mobile/android-components) it can be helpful to replace a local Fennec build with the sample browser (instead of Fenix). The following setup is needed for that.
+
+> TODO
+
 ## Emulator snapshots
 
 When testing migration code the following process has to be repeated multiple times:
