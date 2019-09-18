@@ -26,7 +26,25 @@ When working on migration code it is helpful to have a local Fennec build and a 
 
 ## Fennec
 
-* Checkout the [ESR68 branch](https://hg.mozilla.org/releases/mozilla-esr68/) and setup a regular Fennec build by following `mach bootstrap`. An "artifact mode" build should be sufficient for most migration work.
+Checkout the [ESR68 branch](https://hg.mozilla.org/releases/mozilla-esr68/) and setup a regular Fennec build by following `mach bootstrap`. An "artifact mode" build should be sufficient for most migration work.
+
+Not build and install Fennec (`mach build`, `mach package`, `mach install`).
+
+By default the build from this branch may be looking for an adjust token that does not exist. To get past this problem just create a dummy token and let the build read it:
+
+```
+echo "trackme" > adjust.token
+echo "ac_add_options --with-adjust-sdk-keyfile=`pwd`/adjust.token" >> mozconfig
+```
+
+For setting up Fenix you will need to know the application ID and sharedUserId of your Fennec build. Like the app name (when the app is installed) those will use the username of your build machine:
+
+```
+application id = org.mozilla.fennec_$USERNAME
+sharedUserId = org.mozilla.fennec_$USERNAME.sharedID
+```
+
+If you are unsure about the values then you can grab the APK from `MOZ_OBJDIR/dist/` and inspect its manifest contents in Android Studio.
 
 ## Fenix
 
