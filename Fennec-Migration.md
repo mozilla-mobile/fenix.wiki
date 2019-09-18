@@ -50,15 +50,20 @@ If you are unsure about the values then you can grab the APK from `MOZ_OBJDIR/di
 
 Follow the build instructions in the [README](https://github.com/mozilla-mobile/fenix/blob/master/README.md) to get a Fenix build setup.
 
-Now you'll need to setup your build to use the same application id and sharedUserId as your Fennec build (see above).
+Now you'll need to setup your build to use the same application id and sharedUserId as your Fennec build (see above) as well as turn the build into a debug build.
 
 In `app/build.gradle` (Not the root `build.gradle` file!) look for the `fennecProduction` build type and modify it to use your values.
 
+* Replace "applicationIdSuffix" and "sharedUserId"
+* Remove the "releaseTemplate" inheritance
+
 ```
-        fennecProduction releaseTemplate >> {
+        fennecProduction { // Remove the "releaseTemplate" inheritance here!
             // [..]
             // Replace $USERNAME with the value from your Fennec build
             applicationIdSuffix ".fennec_$USERNAME"
+            debuggable true // Make this build debuggable!
+            matchingFallbacks = ['debug'] // Use "debug" fallback for other dependencies.
             manifestPlaceholders = [
                 // [..]
                 // Replace $USERNAME with the value from your Fennec build
@@ -69,4 +74,4 @@ In `app/build.gradle` (Not the root `build.gradle` file!) look for the `fennecPr
 
 Note that you only need to setup the **suffix** of the application id (Omit `org.mozilla`).
 
-Now select the `geckoBetaFennecProduction` build variant in Android Studio and deploy it.
+Now select the `geckoBetaFennecProduction` build variant in Android Studio  and deploy it.
