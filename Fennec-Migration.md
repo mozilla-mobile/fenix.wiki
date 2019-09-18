@@ -83,9 +83,10 @@ When working on migration code that lives in the [Android Components repository]
 Add the sharedUserId to the AndroidManifest.xml of sample browser:
 
 ```XML
-    <application
-        android:sharedUserId="org.mozilla.fennec_$USERNAME.sharedID"
-        [..]
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:sharedUserId="org.mozilla.fennec_$USERNAME.sharedID"
+    [..]
 ```
 
 Modify the application id in `build.gradle` of the `samples-browser` module and use a versionCode that is higher than your Fennec build (`2100000000` is the highest allowed version code and therefore should always work).
