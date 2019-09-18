@@ -1,6 +1,6 @@
 Project board: https://github.com/orgs/mozilla-mobile/projects/40
 
-# Testing
+# 📱 Testing
 
 ⚠️ **Warning**: Replacing a _Fennec_ (Firefox for Android) installation with _Fenix_ (Firefox Preview) can (and at the time of writing this definitely **will**) result in **DATA LOSS**. Do not replace an installation of Fennec (Firefox for Android) that contains data you do not want to risk losing (e.g. open tabs, history, bookmarks, top sites, ..).
 
@@ -13,14 +13,14 @@ The following links point to the latest *Fenix* (Firefox Preview) builds (Nightl
 
 ❌ **At this point in time you are going to lose data when replacing Fennec (Firefox for Android) with Fenix (Firefox Preview)!**
 
-# Changelog
+# 📝 Changelog
 
 The data migration work is tracked on the following project board:
 https://github.com/orgs/mozilla-mobile/projects/40
 
 * **2019-09-18** - The first [migration builds](https://tools.taskcluster.net/index/project.mobile.fenix.v2.fennec-production/latest) are available now. A Firefox for Android (release) installation can be replaced with them. No actual migration code is in those builds yet. The replaced build is a "clean" Fenix installation.
 
-# Development
+# 💻 Development
 
 When working on migration code it is helpful to have a local Fennec build and a local Fenix build that can replace the Fennec build. The following manual setup is needed to achieve that.
 
@@ -48,4 +48,25 @@ If you are unsure about the values then you can grab the APK from `MOZ_OBJDIR/di
 
 ## Fenix
 
-> TODO
+Follow the build instructions in the [README](https://github.com/mozilla-mobile/fenix/blob/master/README.md) to get a Fenix build setup.
+
+Now you'll need to setup your build to use the same application id and sharedUserId as your Fennec build (see above).
+
+In `app/build.gradle` (Not the root `build.gradle` file!) look for the `fennecProduction` build type and modify it to use your values.
+
+```
+        fennecProduction releaseTemplate >> {
+            // [..]
+            // Replace $USERNAME with the value from your Fennec build
+            applicationIdSuffix ".fennec_$USERNAME"
+            manifestPlaceholders = [
+                // [..]
+                // Replace $USERNAME with the value from your Fennec build
+                "sharedUserId": "org.mozilla.fennec_$USERNAME.sharedID"
+            ]
+        }
+```
+
+Note that you only need to setup the **suffix** of the application id (Omit `org.mozilla`).
+
+Now select the `geckoBetaFennecProduction` build variant in Android Studio and deploy it.
