@@ -75,3 +75,19 @@ In `app/build.gradle` (Not the root `build.gradle` file!) look for the `fennecPr
 Note that you only need to setup the **suffix** of the application id (Omit `org.mozilla`).
 
 Now select the `geckoBetaFennecProduction` build variant in Android Studio  and deploy it. This build should have replaced your Fennec build now.
+
+## Emulator snapshots
+
+When testing migration code the following process has to be repeated multiple times:
+
+* (1) Uninstall an already existing Fennec/Fenix installation
+* (2) Install Fennec
+* (3) Use Fennec to create the necessary data for testing the migration
+* (4) Install Fenix
+* (5) Debug / Test
+
+Steps (1) to (3) can be quite time consuming. Emulator snapshots can help with that:
+
+* Launch an emulator and perform steps 1 to 3. You may need to modify your Fennec build to create an X86 build for your emulator.
+* Click on the three dot menu in the emulator toolbar and select "Snapshots". Press the "Take Snapshot" button. If needed give you snapshot a descriptive name in case you will need to have multiple "test snapshots".
+* With the "Play" button you can always reset your emulator to that state and repeat the migration process.
