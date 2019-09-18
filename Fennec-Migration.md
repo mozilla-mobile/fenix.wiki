@@ -57,7 +57,7 @@ In `app/build.gradle` (Not the root `build.gradle` file!) look for the `fennecPr
 * Replace "applicationIdSuffix" and "sharedUserId"
 * Remove the "releaseTemplate" inheritance
 
-```
+```Groovy
         fennecProduction { // Remove the "releaseTemplate" inheritance here!
             // [..]
             // Replace $USERNAME with the value from your Fennec build
@@ -80,7 +80,26 @@ Now select the `geckoBetaFennecProduction` build variant in Android Studio  and 
 
 When working on migration code that lives in the [Android Components repository](https://github.com/mozilla-mobile/android-components) it can be helpful to replace a local Fennec build with the sample browser (instead of Fenix). The following setup is needed for that.
 
-> TODO
+Add the sharedUserId to the AndroidManifest.xml of sample browser:
+
+```XML
+    <application
+        android:sharedUserId="org.mozilla.fennec_$USERNAME.sharedID"
+        [..]
+```
+
+Modify the application id in `build.gradle` of the `samples-browser` module and use a versionCode that is higher than your Fennec build (`2100000000` is the highest allowed version code and therefore should always work).
+
+```Groovy
+    defaultConfig {
+        applicationId "org.mozilla.fennec_$USERNAME"
+        [..]
+        versionCode 2100000000
+```
+
+
+
+Click on "Sync Project with Gradle Files" and deploy the sample browser. This build should have replaced your Fennec build now.
 
 ## Emulator snapshots
 
