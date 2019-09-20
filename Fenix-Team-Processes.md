@@ -1,4 +1,3 @@
-[Link to Process Doc & Flowchart](https://docs.google.com/document/d/1w_6G4uCfQjyBh0ilQZKz3G-0IvBhzExlg80kaJrBA3c/)
 
 ## Communication channels
 We have a variety of communication channels for internal dev, and best practices are [documented here](https://docs.google.com/document/d/1Qr-uVqbTO9mGGCvF1IW0s0OM2Cdkr2UYwCzrIzqVdnA/edit#).
@@ -41,3 +40,5 @@ We have a variety of communication channels for internal dev, and best practices
 ## Open Questions
 * Numeric estimates will be applied to all issues and metas (for an accurate burndown)
 * Size labels will only apply to engineering work (to help with sprint planning)
+
+More details in [link to Process Doc & Flowchart](https://docs.google.com/document/d/1w_6G4uCfQjyBh0ilQZKz3G-0IvBhzExlg80kaJrBA3c/)
