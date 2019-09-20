@@ -36,9 +36,4 @@ We have a variety of communication channels for internal dev, and best practices
 ## Templates
 - We've created templates for new issues with instruction on how to fill them out based on their request/nature [here](https://github.com/mozilla-mobile/fenix/issues/new/choose)
 
-
-## Open Questions
-* Numeric estimates will be applied to all issues and metas (for an accurate burndown)
-* Size labels will only apply to engineering work (to help with sprint planning)
-
 More details in [link to Process Doc & Flowchart](https://docs.google.com/document/d/1w_6G4uCfQjyBh0ilQZKz3G-0IvBhzExlg80kaJrBA3c/)
