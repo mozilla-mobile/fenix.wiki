@@ -1,9 +1,3 @@
-## Important
-The Fenix team uses the ZenHub add-on to manage their project. Zenhub overlays additional useful features to the regular Github UI. It allows us to use Epics, estimates (by numbers) and allows to add dependencies and blockers. The tool also works cross-repos making it easy to cross-reference issues as well as assign epics to issues that might rely on other teams and repos. 
-This browser add-on tool, when used properly can help, provide a detailed view on progress and remaining work streams and dependencies.
-
-**We ask everyone who works in this repo to install the [browser add-on](https://www.zenhub.com/extension)**.
-
 [Link to Process Doc & Flowchart](https://docs.google.com/document/d/1w_6G4uCfQjyBh0ilQZKz3G-0IvBhzExlg80kaJrBA3c/)
 
 ## Communication channels
