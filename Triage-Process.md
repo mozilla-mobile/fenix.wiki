@@ -66,6 +66,9 @@ We have three levels to communicate how severe an issue is:
 * `S2` - Issue is easily reproduced by large population but doesn’t affect usage
 * `S3` - Issue is an edge case
 
+## Contributors
+If a bug seems like an issue that would be good for a first time contributor to pick up, please add the `good first issue` label. If you think it'd be solid for a contributor in general, add the `help wanted` label.
+
 ## Handing a bug over to other teams
 If a bug is not actionable before another team has looked at it, add one of the following labels AND @mention an appropriate person to triage for their team:
 
