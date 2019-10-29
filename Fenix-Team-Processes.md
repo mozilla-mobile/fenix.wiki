@@ -32,28 +32,27 @@ Purpose: before engineering sprint for a feature starts to discuss:
 ## Sprint Planning
 ### Sprint pre-planning:
 * Build sprint plan based on what is ready (UX/dependencies), priority, and complexity.
-* Add selected user stories to sprint milestone up to capacity.
 
 ### During Sprint Planning:
-* Review all stories/bugs assigned to sprint to make sure there are no open questions.
+* Assign stories/bugs to sprint up to capacity, and resolve any open questions.
 * Size stories as needed.
-* Create engineering tasks for each story in sprint.
+* Go over UX Sprint Plan
 
 ## Backlog Grooming
-* During Backlog Grooming, review and size all user stories assigned to an MVP Backlog that have not been sized.
+* During Backlog Grooming, review and size all user stories assigned to a Must (or Should) Backlog that have not been sized.
 
 ## During Sprint
 * Engineers will label stories as “in progress” as they work begin work on them, and assign story to themselves.
-* IF a user story has a UX component that needs review, when it is ready for review, engineer will label story as “UX Review Needed”, and will @mention the designer in the user story.
-* When a PR has been merged in, the Merger will add the Milestone this code will ship in to the issue. (Careful around soft code freeze! The release may have already been cut, which affects the current milestone.)
-* Engineers will label stories as “QA needed” when the ticket is ready to be tested.
-* QA will label the story as “QA verified” and close the ticket (which will move it to the “Done” column).
-* If a ticket becomes blocked, engineers will label it “waiting” and remove the “in progress” label if applicable, and move it to the "waiting" column.
+* IF a user story has a UX component that needs review, when it is ready for review, engineer will add a screenshot/gif and @mention the designer in the user story.
+* When a PR has been merged in, the Merger verify that Milestone this code will ship in to the issue. (Careful around soft code freeze! The release may have already been cut, which affects the current milestone.)
+* Engineers will label stories with [eng:qa:needed](https://github.com/mozilla-mobile/fenix/labels/eng%3Aqa%3Aneeded) when the ticket is ready to be tested.
+* QA will label the story as [eng:qa:verified](https://github.com/mozilla-mobile/fenix/labels/eng%3Aqa%3Averified) and close the ticket (which will move it to the “Done” column).
+* If a ticket becomes blocked and will miss the sprint, engineers will label it “waiting” and @mention the EPM with the reason. This issue will be moved back to the appropriate backlog.
 * Engineers will remove the “waiting” label and re-apply the appropriate label (“in progress,” “QA needed”).
 
 ## UX Review
 IF a user story has a UX component that needs review, when it is ready for review: 
-*Consider hopping on a call to do a ‘desk check’ with the Designer*
+* Consider hopping on a call to do a ‘desk check’ with the Designer*
 * Engineer will add a gif/screenshot/apk (as applicable to the issue)
 * Engineer will @mention the designer in the user story and ping the Designer on Slack.
 
@@ -62,7 +61,7 @@ IF a user story has a UX component that needs review, when it is ready for revie
     We will also go through UX review during Sprint Demos.
 
 ## QA
-* Engineers will label stories as “QA needed” when the ticket is ready to be tested (which will move the ticket to the ‘Ready for QA’ column’). 
+* Engineers will label stories as [eng:qa:needed](https://github.com/mozilla-mobile/fenix/labels/eng%3Aqa%3Aneeded) when the ticket is ready to be tested (which will move the ticket to the ‘Ready for QA’ column’). 
 * QA will review the ticket and determine whether it can be manually tested. If no QA is needed, QA will close the ticket and move it to the ‘Done’ column.
 
 IF a defect is found:
