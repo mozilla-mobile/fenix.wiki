@@ -3,14 +3,20 @@
 ## Process
 
 ### Phase 1 (Asynchronous)
+This is a very quick triage, to help surface the highest severity issues. Label issues [S1](https://github.com/mozilla-mobile/fenix/labels/S1) if the issue 
+is serious and impacts usage of Fenix for a large population of users. Otherwise, use the [S1-not](https://github.com/mozilla-mobile/fenix/labels/S1-not) so we can re-triage it later.
+
+### Phase 2 (Asynchronous, if time)
 Between group triage meetings the engineering team will take a “first pass” at the list to quickly triage all the low hanging fruit. Bubbling up items that need further cross-functional discussion to the “Group Triage” phase using the `needs:group-triage` label.
 
 
-### Phase 2 (Group Triage)
+### Phase 3 (Group Triage)
 This is our regularly scheduled triage meeting. This potentially includes members of the UX, GeckoView or A-C team. We want to respect everyone’s time by only discussing the items that are bubbled up to this group.
 
 ## How do we triage an issue?
-During triage we want to make sure we understand every new issue that is coming in and add enough information to these issues so that we can decide which ones to work on in the next sprint. Triaging should be done from [this list](https://github.com/mozilla-mobile/fenix/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3A%22%F0%9F%8C%9F+feature+request%22+no%3Amilestone+-label%3Amust+-label%3Acould+-label%3Ashould+-label%3Aneeds%3Agroup-triage+-project%3Amozilla-mobile%2Ffenix%2F9+).
+During triage we want to make sure we understand every new issue that is coming in and add enough information to these issues so that we can decide which ones to work on in the next sprint. Triaging should be done from these lists:
+[Phase 1 - Quick Severity triage](https://github.com/mozilla-mobile/fenix/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3A%22%F0%9F%8C%9F+feature+request%22+no%3Amilestone+-label%3Amust+-label%3Acould+-label%3Ashould+-label%3Aneeds%3Agroup-triage+-project%3Amozilla-mobile%2Ffenix%2F9+-label%3AS1-not+)
+[Phase 2 - Priority triage](https://github.com/mozilla-mobile/fenix/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3A%22%F0%9F%8C%9F+feature+request%22+no%3Amilestone+-label%3Amust+-label%3Acould+-label%3Ashould+-label%3Aneeds%3Agroup-triage+-project%3Amozilla-mobile%2Ffenix%2F9+).
 
 ### Is the issue a feature request?
 If the feature request is a duplicate, link the original issue and close as a dup.
@@ -65,6 +71,7 @@ We have three levels to communicate how severe an issue is:
 * `S1` - Issue impacts usage of Fenix for a large population of users
 * `S2` - Issue is easily reproduced by large population but doesn’t affect usage
 * `S3` - Issue is an edge case
+* `S1-not` - Issue is not an S1, and should be re-triaged later
 
 ### Contributors
 If a bug seems like an issue that would be good for a first time contributor to pick up, please add the `good first issue` label. If you think it'd be solid for a contributor in general, add the `help wanted` label.
