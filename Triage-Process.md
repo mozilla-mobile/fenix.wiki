@@ -18,7 +18,7 @@ During triage we want to make sure we understand every new issue that is coming 
 
 [Phase 1 - Quick Severity triage](https://github.com/mozilla-mobile/fenix/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3A%22%F0%9F%8C%9F+feature+request%22+no%3Amilestone+-label%3Amust+-label%3Acould+-label%3Ashould+-label%3Aneeds%3Agroup-triage+-project%3Amozilla-mobile%2Ffenix%2F9+-label%3AS1-not+)
 
-[Phase 2 - Priority triage](https://github.com/mozilla-mobile/fenix/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3A%22%F0%9F%8C%9F+feature+request%22+no%3Amilestone+-label%3Amust+-label%3Acould+-label%3Ashould+-label%3Aneeds%3Agroup-triage+-project%3Amozilla-mobile%2Ffenix%2F9+).
+[Phase 2 - Priority triage](https://github.com/mozilla-mobile/fenix/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3A%22%F0%9F%8C%9F+feature+request%22+no%3Amilestone+-label%3Amust+-label%3Acould+-label%3Ashould+-label%3Aneeds%3Agroup-triage+-project%3Amozilla-mobile%2Ffenix%2F9+)
 
 ### Is the issue a feature request?
 If the feature request is a duplicate, link the original issue and close as a dup.
