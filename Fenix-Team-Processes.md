@@ -35,6 +35,10 @@ Purpose: before engineering sprint for a feature starts to discuss:
 
 ### During Sprint Planning:
 * Assign stories/bugs to sprint up to capacity, and resolve any open questions.
+    - For each issue added:
+        - [ ] Assign Milestone
+        - [ ] Check if needs SUMO label
+        - [ ] Check if needs L10N label
 * Size stories as needed.
 * Go over UX Sprint Plan
 
