@@ -64,6 +64,14 @@ IF a user story has a UX component that needs review, when it is ready for revie
 
     We will also go through UX review during Sprint Demos.
 
+## Copy Review
+IF a user story has a String that needs a review, when it is ready for review:
+* Raise an issue in Fenix as feature request.
+* Add the needs:strings label.
+* Add the screenshot where the string will be applied.
+* Add detail explanation of the use case.
+* Comment asking the UX designer to review.
+
 ## QA
 * Engineers will label stories as [eng:qa:needed](https://github.com/mozilla-mobile/fenix/labels/eng%3Aqa%3Aneeded) when the ticket is ready to be tested (which will move the ticket to the ‘Ready for QA’ column’). 
 * QA will review the ticket and determine whether it can be manually tested. If no QA is needed, QA will close the ticket and move it to the ‘Done’ column.
