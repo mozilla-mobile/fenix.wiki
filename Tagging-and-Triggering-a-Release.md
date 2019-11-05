@@ -85,3 +85,6 @@ What things do we want to verify:
 # Promoting a release from the `internal` track to the Release track
 
 Who is responsible for promoting a new release from Beta to Release.
+
+# Re-triggering a Nightly
+You can retrigger a Nightly if you have the correct Taskcluster scopes from this [hook](https://tools.taskcluster.net/hooks/project-releng/cron-task-mozilla-mobile-fenix%2Fnightly). It will force-trigger a Nightly build (and print out the taskId at the end of its task).
