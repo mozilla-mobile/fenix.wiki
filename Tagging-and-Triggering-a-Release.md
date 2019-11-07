@@ -14,7 +14,7 @@ This "tag version" should follow one of the following formats:
 * `v1.0.0` (or `v1.0.0-rc.1`) for production releases.
 
 ```
-v1.0.0-beta.0
+v1.0.0-beta.1
  | | |      |
  | | |      \- the beta version (the same production version may be tested in beta multiple times, which this number represents)
  | | |
