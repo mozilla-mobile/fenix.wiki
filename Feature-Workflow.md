@@ -39,6 +39,7 @@ Feature Request ➡️ Prioritization ➡️ UX ➡️ Backlog Grooming ➡️ S
 - When a new issue is picked up from the **Sprint Backlog**, it should move to the **In Progress** Column.
 - Issues for adding a new telemetry probe should be reviewed and approved by a data reviewer during the code review. 
 - Once a PR is reviewed and closed, issue will get a `eng:qa:needed` and moved to the **Ready for QA** column.
+  - If engineering does not believe the issue can be tested (e.g., documentation or build change), they should add a comment to the issue explaining why.  **Note** that they should still add a `eng:qa:needed` label.
 - The next day Nightly should have the changes so PM/QA can verify.
 - Strings are exported for localization.
 
@@ -46,5 +47,6 @@ Feature Request ➡️ Prioritization ➡️ UX ➡️ Backlog Grooming ➡️ S
 - QA will watch for and test issues with `eng:qa:needed` label in the **Ready for QA** column.
 - Once QA completed, QA will add a note with test results/verification. 
 - If acceptance criteria was verified, QA remove the `eng:qa:needed` label, add the 'eng:qa:verified' label, and close the issue.
+- If the issue cannot be effectively tested, QA remove the `eng:qa:needed` label, add the 'eng:qa:not-needed' label, and close the issue.
 - If there are major outstanding issues found, QA remove the `eng:qa:needed` label, and move the issue back to **Sprint Backlog**.
 - If the issues are deemed minor then the issue can be closed and new issues will be created and tracked as follow-up work.
