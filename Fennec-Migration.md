@@ -29,7 +29,7 @@ When working on migration code it is helpful to have a local Fennec build and a 
 
 Checkout the [ESR68 branch](https://hg.mozilla.org/releases/mozilla-esr68/) and setup a regular Fennec build by following `mach bootstrap`. An "artifact mode" build should be sufficient for most migration work.
 
-Not build and install Fennec (`mach build`, `mach package`, `mach install`).
+Now build and install Fennec (`mach build`, `mach package`, `mach install`).
 
 By default the build from this branch may be looking for an adjust token that does not exist. To get past this problem just create a dummy token and let the build read it:
 
