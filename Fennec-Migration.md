@@ -20,6 +20,7 @@ https://github.com/orgs/mozilla-mobile/projects/40
 
 * **2019-09-05** - The first [migration builds](https://tools.taskcluster.net/index/project.mobile.fenix.v2.fennec-production/latest) are available now. A Firefox for Android (release) installation can be replaced with them. No actual migration code is in those builds yet. The replaced build is a "clean" Fenix installation.
 * **2019-10-22** - First iteration of migration code to migrate history, bookmarks and open tabs landed in builds.
+* **2019-11-02** - Firefox Account users remain logged in after migrating to Fenix.
 
 # 💻 Development
 
