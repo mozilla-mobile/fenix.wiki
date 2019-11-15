@@ -6,10 +6,10 @@ Project board: https://github.com/orgs/mozilla-mobile/projects/40
 
 The following links point to the latest *Fenix* (Firefox Preview) builds (Nightly; from `master`) that are setup to **replace** a *Fennec* (Firefox for Android) release version (`org.mozilla.firefox`).
 
-* [ARM64/Aarch64 devices (64 bit; Android 5+)](https://index.taskcluster.net/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/arm64-v8a/geckoBeta/target.apk)
-* [ARM devices (32 bit; Android 5+)](https://index.taskcluster.net/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/armeabi-v7a/geckoBeta/target.apk)
-* [x86_64 devices (64 bit; Android 5+)](https://index.taskcluster.net/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/x86_64/geckoBeta/target.apk)
-* [x86 devices (32 bit; Android 5+)](https://index.taskcluster.net/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/x86/geckoBeta/target.apk)
+* [ARM64/Aarch64 devices (64 bit; Android 5+)](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/arm64-v8a/geckoBeta/target.apk)
+* [ARM devices (32 bit; Android 5+)](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/armeabi-v7a/geckoBeta/target.apk)
+* [x86_64 devices (64 bit; Android 5+)](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/x86_64/geckoBeta/target.apk)
+* [x86 devices (32 bit; Android 5+)](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/x86/geckoBeta/target.apk)
 
 ❌ **At this point in time you are going to lose data when replacing Fennec (Firefox for Android) with Fenix (Firefox Preview)!**
 
