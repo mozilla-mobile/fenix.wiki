@@ -64,7 +64,6 @@ We four priority labels which are described as:
 * Is the feature or product unusable because of this bug?  `P2`
 * Is this a regression found by QA? `P2`
 * Is it an edge case? `P3`
-* Is this an existing bug in production? `P3`
 
 
 ### Severity
