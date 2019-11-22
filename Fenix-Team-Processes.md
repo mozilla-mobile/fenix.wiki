@@ -58,7 +58,7 @@ Purpose: before engineering sprint for a feature starts to discuss:
 IF a user story has a UX component that needs review, when it is ready for review: 
 * Consider hopping on a call to do a ‘desk check’ with the Designer*
 * Engineer will add a gif/screenshot/apk (as applicable to the issue)
-* Engineer will @mention the designer in the user story and ping the Designer on Slack.
+* Engineer will @mention the designer in the user story and ping the Designer on Slack, and add the `needs:UX-feedback` label
 
     UX designer reviews the component (consider hopping on a call to work through minor changes). Communication is key to here between designer and engineer in how they want to go through edits.
 
