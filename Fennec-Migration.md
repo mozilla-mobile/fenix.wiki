@@ -4,6 +4,8 @@ Project board: https://github.com/orgs/mozilla-mobile/projects/40
 
 ⚠️ **Warning**: Replacing a _Fennec_ (Firefox for Android) installation with _Fenix_ (Firefox Preview) can (and at the time of writing this definitely **will**) result in **DATA LOSS**. Do not replace an installation of Fennec (Firefox for Android) that contains data you do not want to risk losing (e.g. open tabs, history, bookmarks, top sites, ..).
 
+## Release
+
 The following links point to the latest *Fenix* (Firefox Preview) builds (Nightly; from `master`) that are setup to **replace** a *Fennec* (Firefox for Android) release version (`org.mozilla.firefox`).
 
 * [ARM64/Aarch64 devices (64 bit; Android 5+)](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/arm64-v8a/geckoBeta/target.apk)
@@ -11,7 +13,20 @@ The following links point to the latest *Fenix* (Firefox Preview) builds (Nightl
 * [x86_64 devices (64 bit; Android 5+)](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/x86_64/geckoBeta/target.apk)
 * [x86 devices (32 bit; Android 5+)](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/project.mobile.fenix.v2.fennec-production.latest/artifacts/public/build/x86/geckoBeta/target.apk)
 
-❌ **At this point in time you are going to lose data when replacing Fennec (Firefox for Android) with Fenix (Firefox Preview)!**
+## Beta
+
+The following links point to the latest *Fenix* (Firefox Preview) builds (Nightly; from `master`) that are setup to **replace** a *Fennec Beta* (Firefox for Android - Beta) release version (`org.mozilla.firefox.beta`).
+
+* [ARM64/Aarch64 devices (64 bit; Android 5+)](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/project.mobile.fenix.v2.fennec-nightly.latest/artifacts/public/build/arm64-v8a/geckoNightly/target.apk)
+* [ARM devices (32 bit; Android 5+)](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/project.mobile.fenix.v2.fennec-nightly.latest/artifacts/public/build/armeabi-v7a/geckoNightly/target.apk)
+* [x86_64 devices (64 bit; Android 5+)](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/project.mobile.fenix.v2.fennec-nightly.latest/artifacts/public/build/x86_64/geckoNightly/target.apk)
+* [x86 devices (32 bit; Android 5+)](https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/project.mobile.fenix.v2.fennec-nightly.latest/artifacts/public/build/x86/geckoNightly/target.apk)
+
+## Nightly
+
+The following links point to the latest *Fenix* (Firefox Preview) builds (Nightly; from `master`) that are setup to **replace** a *Fennec Nightly* (Firefox for Android - Nightly) release version (`org.mozilla.fennec_aurora).
+
+_Not available yet._
 
 # 📝 Changelog
 
