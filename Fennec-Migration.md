@@ -24,7 +24,7 @@ The following links point to the latest *Fenix* (Firefox Preview) builds (Nightl
 
 ## Nightly
 
-The following links point to the latest *Fenix* (Firefox Preview) builds (Nightly; from `master`) that are setup to **replace** a *Fennec Nightly* (Firefox for Android - Nightly) release version (`org.mozilla.fennec_aurora).
+The following links point to the latest *Fenix* (Firefox Preview) builds (Nightly; from `master`) that are setup to **replace** a *Fennec Nightly* (Firefox for Android - Nightly) release version (`org.mozilla.fennec_aurora`).
 
 _Not available yet._
 
