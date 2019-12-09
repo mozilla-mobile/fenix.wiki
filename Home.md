@@ -15,7 +15,7 @@ Firefox Preview is the first step in building a better mobile browser: one thatâ
 
 * Google Play: https://play.google.com/store/apps/details?id=org.mozilla.fenix
 * Release APKs: https://github.com/mozilla-mobile/fenix/releases
-* Nightly APKs: https://tools.taskcluster.net/index/project.mobile.fenix.v2.nightly/latest
+* Nightly APKs: https://firefox-ci-tc.services.mozilla.com/tasks/index/project.mobile.fenix.v2.fennec-nightly/latest
 
 ## Contribute
 
