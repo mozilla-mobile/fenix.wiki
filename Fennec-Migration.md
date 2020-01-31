@@ -44,57 +44,52 @@ https://github.com/orgs/mozilla-mobile/projects/40
 
 When working on migration code it is helpful to have a local Fennec build and a local Fenix build that can replace the Fennec build. The following manual setup is needed to achieve that.
 
+In the example commands below, we assume you are replacing a **Fennec Nightly** build with a **Fenix Nightly** build.
+
 ## Fennec
 
-Checkout the [mozilla-central branch](https://hg.mozilla.org/mozilla-central/) and setup a regular Fennec build by following `mach bootstrap`. An "artifact mode" build should be sufficient for most migration work.
+Download the latest version of Fennec:
 
-When `mach bootstrap` is complete, checkout the [ESR68 branch](https://hg.mozilla.org/releases/mozilla-esr68/), and now build and install Fennec (`mach build`, `mach package`, `mach install`).
+ - [ARM64/Aarch64 devices (64 bit; Android 5+)](https://archive.mozilla.org/pub/mobile/nightly/latest-mozilla-esr68-android-aarch64/)
+ - [ARM devices (32 bit; Android 5+)](https://archive.mozilla.org/pub/mobile/nightly/latest-mozilla-esr68-android-api-16/)
+ - [x86_64 devices (64 bit; Android 5+)](https://archive.mozilla.org/pub/mobile/nightly/latest-mozilla-esr68-android-x86_64/)
+ - [x86 devices (32 bit; Android 5+)](https://archive.mozilla.org/pub/mobile/nightly/latest-mozilla-esr68-android-x86/)
 
-By default the build from this branch may be looking for an adjust token that does not exist. To get past this problem just create a dummy token and let the build read it:
-
-```
-echo "trackme" > adjust.token
-echo "ac_add_options --with-adjust-sdk-keyfile=`pwd`/adjust.token" >> mozconfig
-```
-
-For setting up Fenix you will need to know the application ID and sharedUserId of your Fennec build. Like the app name (when the app is installed) those will use the username of your build machine:
+Strip out the original signature:
 
 ```
-application id = org.mozilla.fennec_$USERNAME
-sharedUserId = org.mozilla.fennec_$USERNAME.sharedID
+zip --delete fennec.apk "META-INF/*"
 ```
 
-If you are unsure about the values then you can grab the APK from `MOZ_OBJDIR/dist/` and inspect its manifest contents in Android Studio.
+Re-sign the APK with your own debug key (that will also be used later for Fenix):
+
+```
+jarsigner -verbose -keystore ~/.android/debug.keystore -storepass android -keypass android fennec.apk androiddebugkey
+```
+
+You can now install this APk that is ready to be used for migration:
+
+```
+adb install fennec.apk
+```
 
 ## Fenix
 
-Follow the build instructions in the [README](https://github.com/mozilla-mobile/fenix/blob/master/README.md) to get a Fenix build setup.
+In the `app/build.gradle`, add the following line in the correct scope to sign your app with the same debug key used on the Fennec APK:
 
-Now you'll need to setup your build to use the same application id and sharedUserId as your Fennec build (see above) as well as turn the build into a debug build.
-
-In `app/build.gradle` (Not the root `build.gradle` file!) look for the `fennecProduction` build type and modify it to use your values.
-
-* Replace "applicationIdSuffix" and "sharedUserId"
-* Remove the "releaseTemplate" inheritance
-
-```Groovy
-        fennecProduction { // Remove the "releaseTemplate" inheritance here!
-            // [..]
-            // Replace $USERNAME with the value from your Fennec build
-            applicationIdSuffix ".fennec_$USERNAME"
-            debuggable true // Make this build debuggable!
-            matchingFallbacks = ['debug'] // Use "debug" fallback for other dependencies.
-            signingConfig signingConfigs.debug // Use the debug signing config
-            manifestPlaceholders = [
-                // Replace $USERNAME with the value from your Fennec build
-                "sharedUserId": "org.mozilla.fennec_$USERNAME.sharedID"
-            ]
-        }
+```groovy
+android {
+  buildTypes {
+    fennecNightly {
+      signingConfig signingConfigs.debug
+    }
+  }
+}
 ```
 
-Note that you only need to setup the **suffix** of the application id (Omit `org.mozilla`).
+Follow the build instructions in the [README](https://github.com/mozilla-mobile/fenix/blob/master/README.md) to get a Fenix build setup.
 
-Now select the `geckoBetaFennecProduction` build variant in Android Studio  and deploy it. This build should have replaced your Fennec build now.
+Now select the `geckoNightlyFennecNightly` build variant in Android Studio and deploy it. This build should have replaced your Fennec build now.
 
 ## Sample browser
 
