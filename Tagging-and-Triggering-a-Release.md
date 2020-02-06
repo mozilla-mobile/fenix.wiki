@@ -13,6 +13,8 @@ This "tag version" should follow one of the following formats:
 * `v1.0.0-beta.1` for beta releases
 * `v1.0.0` (or `v1.0.0-rc.1`) for production releases.
 
+**Since creating a Github Release starts the process, the release entry will not have APKs until the build is done. If no APKs are available, this likely means that the build is still in process.**
+
 ```
 v1.0.0-beta.1
  | | |      |
