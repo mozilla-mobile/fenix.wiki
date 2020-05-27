@@ -1,5 +1,26 @@
 # Fenix Triage
 
+# Fenix Triage Captain + Feature Owner Process
+## Role of triage captain:
+Go through every new issue that “needs triage”; ideally daily.
+* Close any new issues as dupes (if known)
+* Put feature labels on every issue possible + add to feature boards if it exists.
+* If something doesn’t have bug label but is clearly a bug needs to have a 🐞 bug  label on it (same with crash label)
+* If it’s obvious that the issue needs GV, AC, etc and you feel comfortable, file a new issue with those teams to get those bugs triaged by other teams ASAP. Otherwise, just make sure it’s tagged with needs-GV, needs-AC, needs-AS, etc and the feature owner can do this.
+* What to pull into group triage: ambiguous bugs, not sure which labels to put on, not sure severity 
+* Identify and raise only the most top priority issues - ie an insta crash to @here in #fyrefox-eng Slack channel and immediately pull into the sprint with confirmation from Product & feature owner
+* Feature Requests should get correctly labeled and put into the Feature Request board (Fenix Product Backlog: https://github.com/mozilla-mobile/fenix/projects/45)
+
+## Role of Feature Owners:
+* Check your labels + bug at least once a week
+* Nominate top issues into the inbox so we can pull into the backlog before sprint planning
+* Put your “needs:AC” tickets into the AC Top 10 for Sawyer to Triage. 
+* Put your “needs:gv” and “needs:gecko” tickets into the Fenix GeckoView board for Jeff to Triage. 
+* GeckoView tickets need a linked bugzilla ticket and ideally, a priority 
+
+## Role of Product:
+* Nominate issues by either pulling them into the Group Triage column of Triage board if needed or pulling tickets into the prioritized backlog to discuss at backlog grooming and sprint planning
+
 ## Process
 
 ### Phase 1 (Asynchronous)
