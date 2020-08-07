@@ -13,9 +13,11 @@ Firefox Preview is the first step in building a better mobile browser: one thatâ
 
 ## Download
 
-* Google Play: https://play.google.com/store/apps/details?id=org.mozilla.fenix
+* Google Play: [Release](https://play.google.com/store/apps/details?id=org.mozilla.firefox) 
+* Google Play: [Beta](https://play.google.com/store/apps/details?id=org.mozilla.firefox_beta) 
+* Google Play: [Nightly](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
 * Release APKs: https://github.com/mozilla-mobile/fenix/releases
-* Nightly APKs: https://firefox-ci-tc.services.mozilla.com/tasks/index/project.mobile.fenix.v2.fennec-nightly/latest
+* Nightly APKs: https://firefox-ci-tc.services.mozilla.com/tasks/index/mobile.v2.fenix.nightly.latest
 
 ## Contribute
 
@@ -24,5 +26,7 @@ Firefox Preview is the first step in building a better mobile browser: one thatâ
 * [Mozilla Community Participation Guidelines](https://www.mozilla.org/en-US/about/governance/policies/participation/)
 
 ## Communication
-* External: Send us an email to the Fenix mailing list: firefox-preview-feedback@mozilla.com 
+* External: Send us an email to the Fenix mailing list: firefox-preview-feedback@mozilla.com
+* External: [#fenix](https://chat.mozilla.org/#/room/#fenix:mozilla.org) on [Element](https://wiki.mozilla.org/Matrix)
+* External: [Firefox on Android discourse](https://discourse.mozilla.org/c/firefox-android/468)
 * Internal: Find us on slack #Fenix 
