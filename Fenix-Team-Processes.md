@@ -72,6 +72,14 @@ IF a user story has a String that needs a review, when it is ready for review:
 * Add detail explanation of the use case.
 * Comment asking the UX designer to review.
 
+## Engineering review
+Use tags on open PRs to show which part of the process it is on. Some notable ones:
+1. needs:review - PR that needs a review. Anyone should jump on any reviews with this label and help out with reviews. Thanks in advance.
+2. pr:needs-ac-bump - PR that is waiting for a AC bump. Typically, we use “waiting”, but this provides us with a bit more context.
+3. pr:approved - PR that has been approved. This one is a bit easier to parse visually compare to the Approved in the GitHub summary
+4. pr:waiting-for-authors - PR that has been approved and awaiting any changes before they can land. Usually a PR might be approved, but has not been landed because it is waiting for followup changes.
+5. ux:approved - UX has approved the PR changes. This helps track UX approved PRs following a “needs:UX-feedback” which we typically request for any visual changes.
+
 ## QA
 * Engineers will label stories as [eng:qa:needed](https://github.com/mozilla-mobile/fenix/labels/eng%3Aqa%3Aneeded) when the ticket is ready to be tested (which will move the ticket to the ‘Ready for QA’ column’). 
 * QA will review the ticket and determine whether it can be manually tested. If no QA is needed, QA will close the ticket and move it to the ‘Done’ column.
