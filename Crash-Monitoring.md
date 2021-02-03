@@ -7,8 +7,8 @@
 * Ignore `level:info` issues (blue labels in Sentry).  These issues are informational only.
 
 ## What to do when monitoring crashes:
-* Look at Sentry Fenix-nightly overview.  Go though trending issues. https://sentry.prod.mozaws.net/operations/firefox-nightly/dashboard/
-* Look at Sentry custom search https://sentry.prod.mozaws.net/operations/firefox-nightly/?query=is%3Aunresolved+level%3Afatal+level%3Aerror
+* Look at Sentry Fenix-nightly overview.  Go though trending issues. [Sentry Dashboard](https://sentry.prod.mozaws.net/operations/firefox-nightly/dashboard/)
+* Look at Sentry custom search [Sentry Query](https://sentry.prod.mozaws.net/operations/firefox-nightly/?query=is%3Aunresolved+level%3Aerror+level%3Afatal)
 
 ## How to determine a crash requires actions:
 * Crashes that have level either Fatal or Error.
@@ -22,13 +22,13 @@
   * The histogram on the right side can help determine this along with checking the Firefox-Beta and Firefox Sentry products.
 * Triage the crash to determine if the issue is real and requires a Github issue to track it. 
   * When filing an issue add a link to it as a comment in the Sentry crash for the products (nightly, beta, release) where the crash appears.
-* If a Github issue is required to track the crash, put the issue in the staging board. https://github.com/orgs/mozilla-mobile/projects/70
+* If a Github issue is required to track the crash, put the issue in the [Android Team Backlog Staging Board](https://github.com/orgs/mozilla-mobile/projects/70).
 
 ## What can you do to help when not monitoring crashes
 * If you recently landed a new module / change that is significant, contact the crash monitor so they are aware of it.
 
 ## Crash monitoring with Socorro
-* Look at https://crash-stats.mozilla.org/topcrashers/?product=Fenix&version=0.0a1&days=3&_range_type=build for reports on Nightly builds.
+* Look at [Top Crashers for Fenix Nightly](https://crash-stats.mozilla.org/topcrashers/?product=Fenix&version=0.0a1&days=3&_range_type=build) for reports on Nightly builds.
   * This will return zero results if GV build ID is greater than 3 days old. Change to the 7 day view and ask #releaseduty-mobile in Slack about the GV upgrade task being broken.
 * Ignore [INFO] issues.
 * Use Sentry, Github and Bugzilla to determine if the crash has already been reported.
