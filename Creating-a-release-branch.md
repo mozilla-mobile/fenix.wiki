@@ -17,5 +17,6 @@
     ```
 4. Update the `version.txt` to the new Fenix release version.
 3. Push the branch upstream: `git push upstream HEAD`
+    - From there, the build automation will recognize the protected branch name and trigger the necessary build tasks.
+5. Create a new [milestone](https://github.com/mozilla-mobile/fenix/milestones) for the next release.
 
-From there, the build automation will recognize the protected branch name and trigger the necessary build tasks.
