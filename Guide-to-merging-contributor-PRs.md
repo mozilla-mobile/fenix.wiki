@@ -1,0 +1,32 @@
+# Guide to review and merge contributor PRs for Firefox Android team members
+
+Contributor PRs will run a specific suite of CI tests (excluding UI tests) in order to protect secrets. Once a Firefox Android team member has reviewed the PR and deemed it safe, we can use the following steps to run the full CI suite.
+
+## Command line instructions
+
+_Note: these instructions use https://cli.github.com/_
+
+1. Fetch upstream changes and locally check out the contributor's branch onto your fork
+
+`git fetch --all`
+
+`gh pr checkout <PR number>` or `gh pr checkout <PR number> -R mozilla-mobile/fenix`
+
+Example: 
+`gh pr checkout 12345 -R mozilla-mobile/fenix` for https://github.com/mozilla-mobile/fenix/pull/12345
+
+2. Push branch to your fork using the name of the contributor's branch
+
+`git push origin <pr-branch-name>`
+
+Example: 
+If the contributor's branch is named `eliserichards:my-fun-branch1` --
+`git push origin my-fun-branch1`
+
+3. Create a PR from _your fork's_ copy of the branch e.g. https://github.com/mozilla-mobile/fenix/compare/master...eliserichards:my-fun-branch1
+
+Once you create this PR, all of the CI will run. Once everything is green, it will enable the Big Green Button on both **your** PR and **the original contributor PR**. 
+
+Please try to note in the PR description which PR you are running CI for.
+
+4. Merge either your PR or the original PR, and close the other PR since it is no longer needed.
