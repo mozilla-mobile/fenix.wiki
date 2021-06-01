@@ -16,6 +16,6 @@
 
     ```
 4. Update the `version.txt` to the new Fenix release version.
-3. Push this as a PR with the commit message "Set version to [version]"
+3. Push this as a PR with the commit message "Set version to [version]".
 5. Create a new [milestone](https://github.com/mozilla-mobile/fenix/milestones) for the next release.
 
