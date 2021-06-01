@@ -35,7 +35,7 @@ Automation should take over after you land your PR into the upstream `releases_v
 
 ### Ask for Help
 
-If you run into any problems, please ask questions on Slack in #releaseduty-mobile.
+If you run into any problems, please ask any questions on Slack in #releaseduty-mobile.
 
 References:
 - https://github.com/mozilla-mobile/fenix/tree/releases_v90.0.0
