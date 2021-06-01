@@ -28,9 +28,14 @@ Automation should take over after you land your PR into the upstream `releases_v
 
 <img width="399" alt="Screen Shot 2021-06-01 at 12 45 10 PM" src="https://user-images.githubusercontent.com/1190888/120370929-2cce1480-c2e3-11eb-8541-ca1b1f02c1ab.png">
 
-### Bumping the Nightly release version 
+### Bumping the Nightly release version
+
 1. After creating a new release, update the `version.txt` to the next Fenix beta release version in a new branch. This should be the `[version + 1]`. For example, if the release cut was for `90`, we're looking to prepare the latest nightly for `91`. See https://github.com/mozilla-mobile/fenix/pull/19749 for an example.
 2. Land the updated `version.txt` into `master` with a review from someone from relman (#releaseduty-mobile).
+
+### Ask for Help
+
+If you run into any problems, please ask questions on Slack in #releaseduty-mobile.
 
 References:
 - https://github.com/mozilla-mobile/fenix/tree/releases_v90.0.0
