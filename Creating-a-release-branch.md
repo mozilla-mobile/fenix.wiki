@@ -18,7 +18,7 @@
 
     ```
     For reference, the AC release checklist can be found at https://mozac.org/contributing/release-checklist. 
-3. Update the `version.txt` to the new Fenix release version in the `releases_v[version]` branch.
+3. Update the `version.txt` to the new Fenix release version in the `releases_v[version]` branch. The version might already be correct from bumping the Nightly release version process. So, verify that the version is set correctly.
 4. In the GitHub UI, create a branch on the upstream with the format `releases_v[version]`.
 5. Push the `releases_v[version]` branch as a PR with the commit message "Set version to [version]" and commit into the upstream `releases_v[version]` branch. 
 6. Create a new [milestone](https://github.com/mozilla-mobile/fenix/milestones) for the next release and close the existing milestone.
