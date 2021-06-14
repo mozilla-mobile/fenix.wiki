@@ -28,4 +28,4 @@ Firefox Preview is the first step in building a better mobile browser: one thatâ
 ## Communication
 * External: [#fenix](https://chat.mozilla.org/#/room/#fenix:mozilla.org) on [Element](https://wiki.mozilla.org/Matrix)
 * External: [Firefox on Android discourse](https://discourse.mozilla.org/c/firefox-android/468)
-* Internal: Find us on slack #Fenix 
+* Internal: Find us on slack #fenix-team 
