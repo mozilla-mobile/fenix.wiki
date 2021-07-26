@@ -1,5 +1,7 @@
 # Creating new telemetry probes
 
+Unless we need to see the sequence of events, we should implement counters inside of `metrics` instead of `Events`. Example of changing `Event` probes into `metrics`: https://github.com/mozilla-mobile/fenix/pull/19733/files
+
 ## Creating metrics
 ...
 
