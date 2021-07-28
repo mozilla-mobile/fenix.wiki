@@ -8,6 +8,7 @@ If adding a new Glean event, follow these steps:
 6. Submit a data review ([example found here](https://github.com/mozilla-mobile/fenix/pull/5266#issuecomment-530933813))
 7. Update the [metrics.yaml](https://github.com/mozilla-mobile/fenix/blob/master/app/metrics.yaml#L18) with the data review
 9. Add a Glean Annotation to your metric see steps [here](https://github.com/mozilla-mobile/fenix/wiki/Add-a-Glean-Annotation-for-an-event).
+
 A full example of adding an event with keys can be found [here](https://github.com/mozilla-mobile/fenix/pull/5107/files)
 
 ## Creating a Leanplum Telemetry Event
