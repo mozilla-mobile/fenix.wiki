@@ -10,6 +10,15 @@ Unless we need to see the sequence of events, we should implement counters insid
 ## Creating events
 ...
 
+## Creating Glean Annotations 
+
+Glean Annotations repository: https://github.com/mozilla/glean-annotations
+
+See [Add a Glean Annotation for an event](https://github.com/mozilla-mobile/fenix/wiki/Add-a-Glean-Annotation-for-an-event) for instructions.
+
+More info [here](https://mozilla.github.io/glean-annotations/contributing/creating/)
+
+
 # Data review
 
 Data reviews are needed on all PRs that add new telemetry or modify existing telemetry. 
