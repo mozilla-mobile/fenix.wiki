@@ -22,12 +22,12 @@ Purpose: before engineering sprint for a feature starts to discuss:
 * Negotiate scope and discuss changes if tasks are too large for a single sprint
 
 ## Triage
-* During Triage meetings, review all new issues (bugs and enhancement requests) to determine whether they should be addressed in MVP or added to backlog:
-* Add priority (P1/P2 consider for MVP. P3 pushout)
-* Move bugs to Bugs milestone. 
+* The team triages GitHub issues asynchronously. This involves reviewing all new issues (bugs, crashes, and feature requests) to determine whether they should be addressed in MVP or added to backlog for future sprints.
+### Process
+* Add appropriate labels for [features](https://github.com/mozilla-mobile/fenix/labels?q=Feature)
+* Add to appropriate Projects ([1](https://github.com/orgs/mozilla-mobile/projects), [2](https://github.com/mozilla-mobile/fenix/projects))
+* Note any urgent issues and tag Product Team when needed
 * After triage, Product Team reviews all of the P1/P2 enhancement request items, and:
-* Make into User story (set as an Epic and provide User Story details in preparation for backlog grooming).
-* Assign to MVP backlog as appropriate.
 
 ## Sprint Planning
 ### Sprint pre-planning:
@@ -35,23 +35,20 @@ Purpose: before engineering sprint for a feature starts to discuss:
 
 ### During Sprint Planning:
 * Assign stories/bugs to sprint up to capacity, and resolve any open questions.
-    - For each issue added:
-        - [ ] Assign Milestone
-        - [ ] Check if needs SUMO label
-        - [ ] Check if needs L10N label
-* Size stories as needed.
+* Size stories as needed. Most sizing is happening asynchronously.
 * Go over UX Sprint Plan
 
 ## Backlog Grooming
-* During Backlog Grooming, review and size all user stories assigned to a Must (or Should) Backlog that have not been sized.
+* During Backlog Grooming, review and all user stories assigned to Backlog that have not been sized.
+* ...
 
 ## During Sprint
 * Engineers will label stories as “in progress” as they work begin work on them, and assign story to themselves.
-* IF a user story has a UX component that needs review, when it is ready for review, engineer will add a screenshot/gif and @mention the designer in the user story.
+* IF a user story has a UX component that needs review, when it is ready for review, engineer will add a screenshot/gif and @mention the designer in the user story. Add the "needs:ux-review" label to the PR.
 * When a PR has been merged in, the Merger verify that Milestone this code will ship in to the issue. (Careful around soft code freeze! The release may have already been cut, which affects the current milestone.)
 * Engineers will label stories with [eng:qa:needed](https://github.com/mozilla-mobile/fenix/labels/eng%3Aqa%3Aneeded) when the ticket is ready to be tested.
 * QA will label the story as [eng:qa:verified](https://github.com/mozilla-mobile/fenix/labels/eng%3Aqa%3Averified) and close the ticket (which will move it to the “Done” column).
-* If a ticket becomes blocked and will miss the sprint, engineers will label it “waiting” and @mention the EPM with the reason. This issue will be moved back to the appropriate backlog.
+* If a ticket becomes blocked and will miss the sprint, engineers will label it “waiting” and notify the Product Team with the reason. This issue will be moved back to the appropriate backlog.
 * Engineers will remove the “waiting” label and re-apply the appropriate label (“in progress,” “QA needed”).
 
 ## UX Review
