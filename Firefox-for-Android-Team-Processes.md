@@ -70,11 +70,10 @@ IF a user story has a String that needs a review, when it is ready for review:
 
 ## Engineering review
 Use tags on open PRs to show which part of the process it is on. Some notable ones:
-1. needs:review - PR that needs a review. Anyone should jump on any reviews with this label and help out with reviews. Thanks in advance.
-2. pr:needs-ac-bump - PR that is waiting for a AC bump. Typically, we use “waiting”, but this provides us with a bit more context.
-3. pr:approved - PR that has been approved. This one is a bit easier to parse visually compare to the Approved in the GitHub summary
-4. pr:waiting-for-authors - PR that has been approved and awaiting any changes before they can land. Usually a PR might be approved, but has not been landed because it is waiting for followup changes.
-5. ux:approved - UX has approved the PR changes. This helps track UX approved PRs following a “needs:UX-feedback” which we typically request for any visual changes.
+1. [needs:review](https://github.com/mozilla-mobile/fenix/labels/needs%3Areview) - PR that needs a review. Anyone should jump on any reviews with this label and help out with reviews. Thanks in advance.
+2. [pr:needs-ac](https://github.com/mozilla-mobile/fenix/labels/needs%3Aac) - PR that is waiting for a AC bump. Typically, we use “waiting”, but this provides us with a bit more context.
+3. [pr:approved](https://github.com/mozilla-mobile/fenix/labels/pr%3Aapproved) - PR that has been approved. This one is a bit easier to parse visually compare to the Approved in the GitHub summary
+4. [pr:waiting-for-authors](https://github.com/mozilla-mobile/fenix/labels/pr%3Awaiting-for-authors) - PR that has been approved and awaiting any changes before they can land. Usually a PR might be approved, but has not been landed because it is waiting for followup changes.
 
 ## QA
 * Engineers will label stories as [eng:qa:needed](https://github.com/mozilla-mobile/fenix/labels/eng%3Aqa%3Aneeded) when the ticket is ready to be tested (which will move the ticket to the ‘Ready for QA’ column’). 
