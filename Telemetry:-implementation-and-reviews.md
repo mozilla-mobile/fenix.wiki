@@ -50,3 +50,16 @@ download_notification:
 When a telemetry probe is being renewed, do not remove the old data review links from `metrics.yaml`. The new approval should be added to the existing list.
 
 Make sure you are selecting the correct Category of data that is being collected: https://wiki.mozilla.org/Data_Collection#Data_Collection_Categories
+
+# Renewing existing telemetry
+
+1. Make a list of probes that will be expiring with the links to their original data-reviews. This should be done at least a few weeks prior to the events/metrics' expiration date. 
+2. For any technical probes, e.g. `preferences.remote_debugging_enabled`, get approval from the engineering team.
+3. For performance probes, e.g. `startup.timeline.framework_primary`, get approval from the performance team.
+4. For product telemetry, get approval from the product team.
+
+## Approval process
+
+For each telemetry probe that we want to renew, the data-review will ask us [these questions](https://github.com/mozilla/data-review/blob/main/renewal_request.md). Each probe/group of related probes should have answers to those questions ([example](https://github.com/mozilla-mobile/fenix/pull/20517#issuecomment-887038794)). 
+
+For product-defined telemetry, this will involve meeting with a product manager and discussing each probe. There are three options: renew the probe for another length of time (usually 6 months), let the probe expire to evaluate later if the probe is still needed, or remove the probe entirely.
