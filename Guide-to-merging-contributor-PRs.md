@@ -25,8 +25,8 @@ If the contributor's branch is named `eliserichards:my-fun-branch1` --
 
 3. Create a PR from _your fork's_ copy of the branch e.g. https://github.com/mozilla-mobile/fenix/compare/master...eliserichards:my-fun-branch1
 
-Once you create this PR, all of the CI will run. Once everything is green, it will enable the Big Green Button on both **your** PR and **the original contributor PR**. 
+Once you create this PR, all of the CI will run. Once everything is green, you will be able to add the "needs landing" label to merge.
 
 Please try to note in the PR description which PR you are running CI for.
 
-4. Merge either your PR or the original PR, and close the other PR since it is no longer needed.
+4. Merge _your_ PR, and close the original PR since it is no longer needed. **Do not merge the original contributor PR:** while it'd be preferable, it will block the merge queue requiring manual intervention! See [#20598](https://github.com/mozilla-mobile/fenix/issues/20598): the functionality appears to have broken with the introduction of mergify.
