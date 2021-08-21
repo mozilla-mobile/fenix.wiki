@@ -21,11 +21,11 @@
 3. Record it and its KEYS inside of [GleanMetricsService.kt](https://github.com/mozilla-mobile/fenix/blob/master/app/src/main/java/org/mozilla/fenix/components/metrics/GleanMetricsService.kt)
 4. Send the event from the proper place in the code with `context.components.analytics.track(EVENT)`
 5. Create a pull request
+* A full example of adding an event with keys can be found [here](https://github.com/mozilla-mobile/android-components/pull/10837) (Android Components) and [here](https://github.com/mozilla-mobile/fenix/pull/20909) (Fenix)
 6. Submit a data review ([example found here](https://github.com/mozilla-mobile/fenix/pull/20909#issuecomment-902119039))
 7. Update the [metrics.yaml](https://github.com/mozilla-mobile/fenix/blob/master/app/metrics.yaml) with the data review
 9. Add a Glean Annotation to your metric see steps [here](https://github.com/mozilla-mobile/fenix/wiki/Add-a-Glean-Annotation-for-an-event).
 10. For startup metrics, make sure to manually test it with https://debug-ping-preview.firebaseapp.com/
-* A full example of adding an event with keys can be found [here](https://github.com/mozilla-mobile/android-components/pull/10837) (Android Components) and [here](https://github.com/mozilla-mobile/fenix/pull/20909) (Fenix)
 
 ## Review
 * Add a developer that understands telemetry to review your change.
