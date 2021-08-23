@@ -10,4 +10,6 @@ To keep us safe when you want to remove strings from nightly:
 ```xml   
     <string name="onboarding_close" moz:removedIn="93" tools:ignore="UnusedResources">Close</string>
 ```
+Example PR https://github.com/mozilla-mobile/fenix/pull/20980.
+
 We are going to add some automatization to delete the strings that have the `moz:removedIn` attributes where a full cycle has happen (3 releases versions from the actual release version).
