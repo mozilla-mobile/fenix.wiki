@@ -58,8 +58,67 @@ Make sure you are selecting the correct Category of data that is being collected
 3. For performance probes, e.g. `startup.timeline.framework_primary`, get approval from the performance team.
 4. For product telemetry, get approval from the product team.
 
+
 ## Approval process
 
 For each telemetry probe that we want to renew, the data-review will ask us [these questions](https://github.com/mozilla/data-review/blob/main/renewal_request.md). Each probe/group of related probes should have answers to those questions ([example](https://github.com/mozilla-mobile/fenix/pull/20517#issuecomment-887038794)). 
+
+### Example renewal data request
+```
+# Request for Data Collection Renewal
+
+`onboarding:`
+ fxa_auto_signin:
+fxa_manual_signin
+privacy_notice
+pref_toggled_private_browsing
+pref_toggled_toolbar_position
+pref_toggled_tracking_prot
+pref_toggled_theme_picker
+finish
+1) Provide a link to the initial Data Collection Review Request for this collection.
+- https://github.com/mozilla-mobile/fenix/pull/11867
+- https://github.com/mozilla-mobile/fenix/pull/15713#issuecomment-703972068
+- https://github.com/mozilla-mobile/fenix/pull/19924#issuecomment-861423789
+
+2) When will this collection now expire? 08/01/2022
+3) Why was the initial period of collection insufficient?
+We will be optimizing and experimenting with onboarding in H2.
+
+`search_shortcuts:`
+ selected
+1) Provide a link to the initial Data Collection Review Request for this collection.
+- https://github.com/mozilla-mobile/fenix/pull/1202#issuecomment-476870449
+- https://github.com/mozilla-mobile/fenix/pull/15713#issuecomment-703972068
+- https://github.com/mozilla-mobile/fenix/pull/19924#issuecomment-861423789
+
+2) When will this collection now expire? 08/01/2022
+3) Why was the initial period of collection insufficient?
+Important for revenue tracking and optimization.
+
+`Toolbar_settings:`
+ changed_position:
+1) Provide a link to the initial Data Collection Review Request for this collection.
+- https://github.com/mozilla-mobile/fenix/pull/6608
+- https://github.com/mozilla-mobile/fenix/pull/15713#issuecomment-703972068
+- https://github.com/mozilla-mobile/fenix/pull/19924#issuecomment-861423789
+
+2) When will this collection now expire? 08/01/2022
+3) Why was the initial period of collection insufficient?
+The data didn’t initially tell us what we wanted (there were bugs), so we want to continue tracking this so we can answer our questions.
+
+`login_dialog:`
+ displayed:
+cancelled
+saved
+never_save
+1) Provide a link to the initial Data Collection Review Request for this collection.
+- https://github.com/mozilla-mobile/fenix/pull/13050
+- https://github.com/mozilla-mobile/fenix/pull/19924#issuecomment-861423789
+
+2) When will this collection now expire? 08/01/2022
+3) Why was the initial period of collection insufficient?
+Still need to optimize this feature and we want trends from 6+mo of data.
+```
 
 For product-defined telemetry, this will involve meeting with a product manager and discussing each probe. There are three options: renew the probe for another length of time (usually 6 months), let the probe expire to evaluate later if the probe is still needed, or remove the probe entirely.
