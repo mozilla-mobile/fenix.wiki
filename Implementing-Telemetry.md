@@ -28,9 +28,12 @@
 10. For startup metrics, make sure to manually test it with https://debug-ping-preview.firebaseapp.com/
 
 ## Review
+See more [here](https://github.com/mozilla-mobile/fenix/wiki/Telemetry:-implementation-and-reviews)
 * Add a developer that understands telemetry to review your change.
 * Add a developer from the Glean team as reviewer if needed.
 * Data review.
+
+Implement
 
 ## After Merge
 * Make a note to revisit your telemetry changes when it makes it to beta/release.
