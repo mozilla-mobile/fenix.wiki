@@ -67,24 +67,6 @@ For each telemetry probe that we want to renew, the data-review will ask us [the
 ```
 # Request for Data Collection Renewal
 
-`onboarding:`
- fxa_auto_signin:
-fxa_manual_signin
-privacy_notice
-pref_toggled_private_browsing
-pref_toggled_toolbar_position
-pref_toggled_tracking_prot
-pref_toggled_theme_picker
-finish
-1) Provide a link to the initial Data Collection Review Request for this collection.
-- https://github.com/mozilla-mobile/fenix/pull/11867
-- https://github.com/mozilla-mobile/fenix/pull/15713#issuecomment-703972068
-- https://github.com/mozilla-mobile/fenix/pull/19924#issuecomment-861423789
-
-2) When will this collection now expire? 08/01/2022
-3) Why was the initial period of collection insufficient?
-We will be optimizing and experimenting with onboarding in H2.
-
 `search_shortcuts:`
  selected
 1) Provide a link to the initial Data Collection Review Request for this collection.
