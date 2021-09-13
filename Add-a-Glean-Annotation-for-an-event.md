@@ -22,4 +22,5 @@ tags:
 ---
 ```
 
-3. Edit the  generic comment at the bottom, with one that describes your new event.
+3. Create a pull request with your changes, see example [here](https://github.com/mozilla/glean-annotations/pull/77/files).
+
