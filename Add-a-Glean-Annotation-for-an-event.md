@@ -11,7 +11,6 @@ After your PR for the new Glean events is approved, follow these steps:
 tags:
   - Privacy&Security
 ---
-
 ```
 If the metric fits multiple tags, please feel free to add it under the `tag` section:
 
@@ -21,7 +20,6 @@ tags:
   - Settings
   - MainMenu
 ---
-
 ```
 
 3. Edit the  generic comment at the bottom, with one that describes your new event.
