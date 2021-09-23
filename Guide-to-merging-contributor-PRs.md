@@ -16,6 +16,8 @@ gh pr checkout 12345 -R mozilla-mobile/fenix # for https://github.com/mozilla-mo
 ```
 2. Rename your local branch's name
 ```
+git branch -m <new branch name>
+
 # Example: If the contributor's branch is named `eliserichards:my-fun-branch1`
 git branch -m ci-for-my-fun-branch1
 ```
