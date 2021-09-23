@@ -32,7 +32,7 @@ git push origin ci-for-my-fun-branch1
 
 **Do not use the contributor's branch name exactly.** This may trigger a situation where the contributor PR blocks the merge queue and we're unable to land any changes.
 
-4. Create a PR from _your fork's_ copy of the branch e.g. https://github.com/mozilla-mobile/fenix/compare/master...eliserichards:my-fun-branch1
+4. Create a PR from _your fork's_ copy of the branch e.g. https://github.com/mozilla-mobile/fenix/compare/main...eliserichards:my-fun-branch1
 
 Once you create this PR, all of the CI will run. Once everything is green, you will be able to add the "needs landing" label to merge.
 
