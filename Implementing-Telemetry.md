@@ -25,7 +25,7 @@
 6. Submit a data review ([example found here](https://github.com/mozilla-mobile/fenix/pull/20909#issuecomment-902119039))
 7. Update the [metrics.yaml](https://github.com/mozilla-mobile/fenix/blob/master/app/metrics.yaml) with the data review
 9. Add a Glean Annotation to your metric see steps [here](https://github.com/mozilla-mobile/fenix/wiki/Add-a-Glean-Annotation-for-an-event).
-10. For startup metrics, make sure to manually test it with https://debug-ping-preview.firebaseapp.com/
+10. For startup metrics, make sure to [manually test it](https://github.com/mozilla-mobile/fenix/wiki/Test-telemetry-pings)
 
 ## Review
 See more [here](https://github.com/mozilla-mobile/fenix/wiki/Telemetry:-implementation-and-reviews)
