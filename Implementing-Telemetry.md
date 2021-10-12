@@ -36,5 +36,7 @@ See more [here](https://github.com/mozilla-mobile/fenix/wiki/Telemetry:-implemen
 Implement
 
 ## After Merge
-* Make a note to revisit your telemetry changes when it makes it to beta/release.
-* Work with the data science team to make sure that they are seeing data that meet their requirements.
+1. Make a note to revisit your telemetry changes when it makes it to beta/release.
+* for events, go to Glean dictionary and find the event you want to verify.  Click on the Looker link on the bottom of the page to confirm that the event is being reported.  (For example, for credit_cards.modified, the Glean dictionary link is https://dictionary.telemetry.mozilla.org/apps/fenix/metrics/credit_cards_modified.  On the bottom click on the "credit_cards.modified" link next to Looker to see event count)
+* for metrics, create a query (ex: https://sql.telemetry.mozilla.org/queries/82373) to confirm that metric is being reported.
+2. Work with the data science team to make sure that they are seeing data that meet their requirements.
