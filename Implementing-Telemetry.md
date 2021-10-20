@@ -1,6 +1,7 @@
 ## Things to note before implementation:
 * Understand that telemetry is important, it is not just a checkmark for feature completion.
 * The consumer of the telemetry is the data science team.
+* When in doubt, please follow the example implementation, documentation and data review format linked below.
 
 ## Procedure to follow before implementing the telemetry:
 1. Understand the feature that we are adding telemetry to.
