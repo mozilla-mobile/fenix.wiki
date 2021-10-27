@@ -8,7 +8,7 @@
 
 ## What to do when monitoring crashes:
 * Look at Sentry Fenix-nightly overview.  Go though trending issues. [Sentry Dashboard](https://sentry.prod.mozaws.net/operations/firefox-nightly/dashboard/).
-* Look at Sentry custom search [Sentry Query](https://sentry.prod.mozaws.net/operations/firefox-nightly/?query=is%3Aunresolved+level%3Aerror+level%3Afatal).
+* Look at Sentry custom search [Sentry Query](https://sentry.prod.mozaws.net/operations/firefox-nightly/?query=is%3Aunresolved+level%3Afatal+firstSeen%3A-1w).
 
 ## How to determine a crash requires actions:
 * Crashes that have level either Fatal or Error.
