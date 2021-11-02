@@ -1,16 +1,6 @@
 See https://github.com/mozilla-mobile/fenix/wiki/Telemetry-Checklist for the steps to implement new probes.
 
-# Creating new telemetry probes
-
-Unless we need to see the sequence of events, we should implement counters inside of `metrics` instead of `Events`. Example of changing `Event` probes into `metrics`: https://github.com/mozilla-mobile/fenix/pull/19733/files
-
-## Creating metrics
-...
-
-## Creating events
-...
-
-## Creating Glean Annotations 
+# Creating Glean Annotations 
 
 Glean Annotations repository: https://github.com/mozilla/glean-annotations
 
@@ -53,11 +43,22 @@ Make sure you are selecting the correct Category of data that is being collected
 
 # Renewing existing telemetry
 
-1. Make a list of probes that will be expiring with the links to their original data-reviews. This should be done at least a few weeks prior to the events/metrics' expiration date. 
-2. For any technical probes, e.g. `preferences.remote_debugging_enabled`, get approval from the engineering team.
-3. For performance probes, e.g. `startup.timeline.framework_primary`, get approval from the performance team.
-4. For product telemetry, get approval from the product team.
-
+1. Collect a list of metrics from metrics.yaml file in Fenix that will be expiring in that month
+  a. Currently compiling these in [this doc](https://docs.google.com/document/d/1NGlnTa9TPyTnd3ciUPbwujbITjkX8p8vJybXcZrrM2w/edit#)
+  b. This should be done at least a few weeks prior to the events/metrics' expiration date
+  c. Including metric name, original data review PR link, description (if it’s unclear from the name)
+2. Figure out the owner for each of the metrics (who needs to give the OK to renew/remove)
+  a. Most renewals will need product approval
+  b. Other approvals could come from the engineering team (e.g. `preferences.remote_debugging_enabled`), GV, App Services, Performance (e.g. `startup.timeline.framework_primary`), etc.
+3. Answer any open questions for the metric owners, and get approval from them to:
+  a. Renew the metric (for how long? 6 months? 1 year?)
+  b. Choose not to renew (but not delete)
+  c. Choose to remove the metric
+  d. Renew the metric and set to never expire (this should only be for business critical metrics)
+4. Fill out the [renewal request](https://github.com/mozilla/data-review/blob/main/renewal_request.md) for each metric, with question 3 (“Why was the initial period of collection insufficient?”) being answered by the owner
+5. Open a PR for the renewals
+  a. Sometimes it’s easier to split up the renewals into multiple PRs if there are multiple owners: e.g. product renewals, perf renewals, Fission renewals for December 2021
+6. Get a data review for your [renewal request](https://github.com/mozilla/data-review/blob/main/renewal_request.md) and update each of the metrics’ data-reviews in metrics.yaml to reflect this
 
 ## Approval process
 
