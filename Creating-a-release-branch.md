@@ -30,7 +30,7 @@ Automation should take over after you land your PR into the upstream `releases_v
 <img width="399" alt="Screen Shot 2021-06-01 at 12 45 10 PM" src="https://user-images.githubusercontent.com/1190888/120370929-2cce1480-c2e3-11eb-8541-ca1b1f02c1ab.png">
 
 ### After the release
-1. After creating a new release, update the `version.txt` to the next Fenix beta release version in a new branch. This should be the `[version + 1]`. For example, if the release cut was for `90`, we're looking to prepare the latest nightly for `91`. See https://github.com/mozilla-mobile/fenix/pull/19749 for an example.
+1. In the `main` branch, update the `version.txt` to the next Fenix beta release version in a new PR. This should be the `[version + 1]`. For example, if the release cut was for `90`, we're looking to prepare the latest nightly for `91`. See https://github.com/mozilla-mobile/fenix/pull/19749 for an example.
 2. Land the updated `version.txt` into `main` with a review from someone from relman (#releaseduty-mobile).
 
 ### Ask for Help
