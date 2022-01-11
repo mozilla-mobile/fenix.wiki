@@ -1,5 +1,3 @@
-If you are looking for the AC release checklist, see https://mozac.org/contributing/release-checklist.
-
 ### Creating a new Release Branch
 
 1. Create a branch name with the format `releases_v[version]` (for example: `releases_v87.0.0`).
