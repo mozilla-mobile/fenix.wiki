@@ -1,3 +1,5 @@
+This is instructions for preparing a release branch for Fenix Beta release.
+
 ### Creating a new Release Branch
 
 1. Create a branch name with the format `releases_v[version]` (for example: `releases_v87.0.0`).
