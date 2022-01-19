@@ -25,8 +25,7 @@
 5. Create pull requests
 6. Submit a data review ([example found here](https://github.com/mozilla-mobile/fenix/pull/20909#issuecomment-902119039))
 7. Update the [metrics.yaml](https://github.com/mozilla-mobile/fenix/blob/master/app/metrics.yaml) with the data review
-9. Add a Glean Annotation to your metric see steps [here](https://github.com/mozilla-mobile/fenix/wiki/Add-a-Glean-Annotation-for-an-event).
-10. For startup metrics, make sure to [manually test it](https://github.com/mozilla-mobile/fenix/wiki/Test-telemetry-pings)
+8. For startup metrics, make sure to [manually test it](https://github.com/mozilla-mobile/fenix/wiki/Test-telemetry-pings)
 
 ## Review
 See more [here](https://github.com/mozilla-mobile/fenix/wiki/Telemetry:-implementation-and-reviews)
@@ -34,7 +33,8 @@ See more [here](https://github.com/mozilla-mobile/fenix/wiki/Telemetry:-implemen
 * Add a developer from the Glean team as reviewer if needed.
 * Data review.
 
-Implement
+## Implement
+1. To add feature tags see steps [here](https://github.com/mozilla-mobile/fenix/wiki/Metric-Feature-Tags).
 
 ## After Merge
 1. Make a note to revisit your telemetry changes when it makes it to beta/release.
