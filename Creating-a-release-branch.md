@@ -24,7 +24,7 @@ Instead of updating the AC version manually, you could also wait for automation 
 3. Update the `version.txt` to the new Fenix release version in the `releases_v[version]` branch. The version might already be correct from bumping the Nightly release version process. So, verify that the version is set correctly.
 4. In the GitHub UI, create a branch on the upstream with the format `releases_v[version]`.
 5. Push the `releases_v[version]` branch as a PR with the commit message "Set version to [version]" and commit into the upstream `releases_v[version]` branch. 
-6. Create a new [milestone](https://github.com/mozilla-mobile/fenix/milestones) for the next release and close the existing milestone. Bump all the remaining open issues in the closed milestone to the next releases or remove the tagged milestone depending on what is appropriate.
+6. Create a new [milestone](https://github.com/mozilla-mobile/fenix/milestones) for the next release and close the existing milestone. Bump all the remaining open issues in the closed milestone to the next release or remove the tagged milestone depending on what is appropriate.
 7. Announce the new `releases_v[version]` branch on Slack in #releaseduty-mobile.
 
 Automation should take over after you land your PR into the upstream `releases_v[version]` branch. You can verify by clicking on the branch in the UI, and looking for the green/yellow dot that will list links to the running build tasks.
