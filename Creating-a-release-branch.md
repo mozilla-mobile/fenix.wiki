@@ -38,6 +38,14 @@ We need to also update `version.txt` for the `main` branch in order to prepare b
 1. In the `main` branch, update the `version.txt` to the next Fenix beta release version in a new PR. This should be the `[version + 1]`. For example, if the release cut was for `90`, we're looking to prepare the latest nightly for `91`. See https://github.com/mozilla-mobile/fenix/pull/19749 for an example.
 2. Land the updated `version.txt` into `main` with a review from someone from relman (#releaseduty-mobile).
 
+### Remove removed strings
+
+Now that we made the Beta cut, we can remove all the unused strings marked moz:removedIn <= <Release version subtract 1>. Consult https://wiki.mozilla.org/Release_Management/Calendar for the current Release version.
+
+1. File a GitHub issue named "Remove all unused strings marked moz:removedIn <= <Release version subtract 1>".
+2. Search and remove all strings marked `moz:removedIn="##"`.
+3. Put up a pull request. 
+
 ### Ask for Help
 
 If you run into any problems, please ask any questions on Slack in #releaseduty-mobile.
