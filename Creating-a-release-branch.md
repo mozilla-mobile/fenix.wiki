@@ -25,6 +25,8 @@ Instead of updating the AC version manually, you could also wait for automation 
 4. Create a new [milestone](https://github.com/mozilla-mobile/fenix/milestones) for the next release and close the existing milestone. Bump all the remaining open issues in the closed milestone to the next release or remove the tagged milestone depending on what is appropriate.
 5. Announce the new `releases_v[beta_version].0.0`` branch on Slack in #releaseduty-mobile.
 
+See https://github.com/mozilla-mobile/fenix/pull/22739 for an example.
+
 Automation should take over after you land your PR into the upstream `releases_v[beta_version].0.0` branch. You can verify by clicking on the branch in the UI, and looking for the green/yellow dot that will list links to the running build tasks.
 
 <img width="399" alt="Screen Shot 2021-06-01 at 12 45 10 PM" src="https://user-images.githubusercontent.com/1190888/120370929-2cce1480-c2e3-11eb-8541-ca1b1f02c1ab.png">
