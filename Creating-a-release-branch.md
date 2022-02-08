@@ -21,7 +21,7 @@ Instead of updating the AC version manually, you could also wait for automation 
 
     ```
     
-3. Update the `version.txt` to the new Fenix Beta release version `[beta_version].0.0-beta.1` in the `releases_v[version]` branch. The version might already be correct from bumping the Nightly release version process. So, verify that the version is set correctly.
+3. Update the `version.txt` to the new Fenix Beta release version `[beta_version].0.0-beta.1` in the `releases_v[beta_version].0.0` branch. The version might already be correct from bumping the Nightly release version process. So, verify that the version is set correctly.
 4. Create a new [milestone](https://github.com/mozilla-mobile/fenix/milestones) for the next release and close the existing milestone. Bump all the remaining open issues in the closed milestone to the next release or remove the tagged milestone depending on what is appropriate.
 5. Announce the new `releases_v[beta_version].0.0`` branch on Slack in #releaseduty-mobile.
 
