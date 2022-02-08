@@ -29,7 +29,7 @@ Automation should take over after you land your PR into the upstream `releases_v
 
 <img width="399" alt="Screen Shot 2021-06-01 at 12 45 10 PM" src="https://user-images.githubusercontent.com/1190888/120370929-2cce1480-c2e3-11eb-8541-ca1b1f02c1ab.png">
 
-### Setting up new Nightly buildls
+### Setting up new Nightly builds
 
 We need to also update `version.txt` for the `main` branch in order to prepare beta versions of our Nightly release.
 
