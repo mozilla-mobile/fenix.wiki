@@ -21,8 +21,7 @@ Instead of updating the AC version manually, you could also wait for automation 
 
     ```
     
-3. Update the `version.txt` to the new Fenix Beta release version `[beta_version].0.0-beta.1` in the `releases_v[beta_version].0.0` branch. The version might already be correct from bumping the Nightly release version process. So, verify that the version is set correctly.
-4. Create a new [milestone](https://github.com/mozilla-mobile/fenix/milestones) for the next release and close the existing milestone. Bump all the remaining open issues in the closed milestone to the next release or remove the tagged milestone depending on what is appropriate.
+3. Verify that `version.txt` already refers to the Fenix Beta release version `[beta_version].0.0-beta.1` in the `releases_v[beta_version].0.0` branch. Bump it up manually if necessary.
 5. Announce the new `releases_v[beta_version].0.0`` branch on Slack in #releaseduty-mobile.
 
 See https://github.com/mozilla-mobile/fenix/pull/22739 for an example.
@@ -31,12 +30,13 @@ Automation should take over after you land your PR into the upstream `releases_v
 
 <img width="399" alt="Screen Shot 2021-06-01 at 12 45 10 PM" src="https://user-images.githubusercontent.com/1190888/120370929-2cce1480-c2e3-11eb-8541-ca1b1f02c1ab.png">
 
-### Setting up new Nightly builds
+### Setting up a new Nightly development cycle
 
 We need to also update `version.txt` for the `main` branch in order to prepare beta versions of our Nightly release.
 
-1. In the `main` branch, update the `version.txt` to the next Fenix Nightly release version in a new PR. This should be the `[nightly_version].0.0-beta.1`.
-2. Land the updated `version.txt` into `main` with a review from someone from relman (#releaseduty-mobile).
+1. Create a new [milestone](https://github.com/mozilla-mobile/fenix/milestones) for the `[nightly_version]` and close the existing `[beta_version]` milestone. Bump all the remaining open issues in the closed milestone to the new Nightly milestone or remove the tagged milestone depending on what is appropriate.
+2. In the `main` branch, create a pull request to update the `version.txt` to `[nightly_version].0.0-beta.1`.
+3. Land the updated `version.txt` into `main` with a review from someone from relman (#releaseduty-mobile).
 
 See https://github.com/mozilla-mobile/fenix/pull/23640 for an example.
 
