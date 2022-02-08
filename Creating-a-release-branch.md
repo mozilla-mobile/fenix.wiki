@@ -3,7 +3,7 @@ Instead of updating the AC version manually, you could also wait for automation 
 
 ### Creating a new Beta release branch
 
-1. Create a branch name with the format `releases_v[beta_version].0.0` (for example: `releases_v87.0.0`) off of the `main` branch using the GitHub UI. `[beta_version]` should follow the Firefox Beta release number. See [Firefox Release Calendar](https://wiki.mozilla.org/Release_Management/Calendar).
+1. Create a branch name with the format `releases_v[beta_version].0.0` (for example: `releases_v87.0.0`) off of the `main` branch using the GitHub UI. `[beta_version]` should follow the Firefox Beta version number. See [Firefox Release Calendar](https://wiki.mozilla.org/Release_Management/Calendar).
 2. Create a pull request with the following commit format `Set version to [beta_version].0.0` targeting the `releases_v[beta_version].0.0` branch to pin the Android Components `VERSION` to `[beta_version].0.0`.
 
     ```diff
@@ -42,7 +42,7 @@ See https://github.com/mozilla-mobile/fenix/pull/23640 for an example.
 
 ### Remove removed strings
 
-Now that we made the Beta cut, we can remove all the unused strings marked moz:removedIn <= `[release_version subtract 1]`. `[release_version]` should follow the Firefox Release number. See [Firefox Release Calendar](https://wiki.mozilla.org/Release_Management/Calendar) for the current Release version.
+Now that we made the Beta cut, we can remove all the unused strings marked moz:removedIn <= `[release_version subtract 1]`. `[release_version]` should follow the Firefox Release version. See [Firefox Release Calendar](https://wiki.mozilla.org/Release_Management/Calendar) for the current Release version.
 
 1. File a GitHub issue named "Remove all unused strings marked moz:removedIn <= `[release_version subtract 1]`".
 2. Search and remove all strings marked `moz:removedIn="[release_version subtract 1]"`.
