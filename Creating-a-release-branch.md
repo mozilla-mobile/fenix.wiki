@@ -22,13 +22,12 @@ Instead of updating the AC version manually, you could also wait for automation 
     ```
     
 3. Verify that `version.txt` already refers to the Fenix Beta release version `[beta_version].0.0-beta.1` in the `releases_v[beta_version].0.0` branch. Bump it up manually if necessary.
-5. Announce the new `releases_v[beta_version].0.0`` branch on Slack in #releaseduty-mobile.
-
-See https://github.com/mozilla-mobile/fenix/pull/22739 for an example.
-
-Automation should take over after you land your PR into the upstream `releases_v[beta_version].0.0` branch. You can verify by clicking on the branch in the UI, and looking for the green/yellow dot that will list links to the running build tasks.
+4. Announce the new `releases_v[beta_version].0.0` branch on Slack in #releaseduty-mobile.
+5. Automation should take over after you land your PR into the upstream `releases_v[beta_version].0.0` branch. You can verify by clicking on the branch in the UI, and looking for the green/yellow dot that will list links to the running build tasks.
 
 <img width="399" alt="Screen Shot 2021-06-01 at 12 45 10 PM" src="https://user-images.githubusercontent.com/1190888/120370929-2cce1480-c2e3-11eb-8541-ca1b1f02c1ab.png">
+
+See https://github.com/mozilla-mobile/fenix/pull/22739 for an example.
 
 ### Setting up a new Nightly development cycle
 
@@ -40,7 +39,7 @@ We need to also update `version.txt` for the `main` branch in order to prepare b
 
 See https://github.com/mozilla-mobile/fenix/pull/23640 for an example.
 
-### Remove removed strings
+### Remove unused strings
 
 Now that we made the Beta cut, we can remove all the unused strings marked moz:removedIn <= `[release_version subtract 1]`. `[release_version]` should follow the Firefox Release version. See [Firefox Release Calendar](https://wiki.mozilla.org/Release_Management/Calendar) for the current Release version.
 
