@@ -1,9 +1,10 @@
-This is instructions for preparing a release branch for Fenix Beta release.
+This is instructions for preparing a release branch for Fenix Beta release. For reference, the AC release checklist can be found at https://mozac.org/contributing/release-checklist. 
+Instead of updating the AC version manually, you could also wait for automation to update the [ac version](https://github.com/mozilla-mobile/fenix/actions/workflows/update-ac.yml).
 
 ### Creating a new Beta release branch
 
-1. Create a branch name with the format `releases_v[version]` (for example: `releases_v87.0.0`).
-2. Pin the Android Components version to the final release version with the format `[version].0.0`. For example:
+1. Create a branch name with the format `releases_v[beta_version]` (for example: `releases_v87.0.0`) off of the `main` branch using the GitHub UI. `[beta_version]` should follow the Firefox Beta release number. See [Firefox Release Calendar](https://wiki.mozilla.org/Release_Management/Calendar).
+2. Create a pull request targeting the `releases_v[beta_version]` branch to pin the Android Components version to the final release version with the format `[beta_version].0.0`. For example:
 
     ```diff
     diff --git a/buildSrc/src/main/java/AndroidComponents.kt b/buildSrc/src/main/java/AndroidComponents.kt
@@ -19,8 +20,7 @@ This is instructions for preparing a release branch for Fenix Beta release.
      }
 
     ```
-    For reference, the AC release checklist can be found at https://mozac.org/contributing/release-checklist. 
-Instead of updating the AC version manually, you could also wait for automation to update the [ac version](https://github.com/mozilla-mobile/fenix/actions/workflows/update-ac.yml).
+    
 3. Update the `version.txt` to the new Fenix release version in the `releases_v[version]` branch. The version might already be correct from bumping the Nightly release version process. So, verify that the version is set correctly.
 4. In the GitHub UI, create a branch on the upstream with the format `releases_v[version]`.
 5. Push the `releases_v[version]` branch as a PR with the commit message "Set version to [version]" and commit into the upstream `releases_v[version]` branch. 
