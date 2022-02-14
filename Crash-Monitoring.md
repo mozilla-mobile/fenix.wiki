@@ -1,6 +1,7 @@
 ## Important
 * The main goal here is not to file an issue for every single distinct crash report, but to find regressions of new problems that need to be addressed.
 * Once you're familiar with the process this should not take more than 10 mins in the morning.
+* Quick links to [Sentry Query](https://sentry.prod.mozaws.net/operations/firefox-nightly/?query=is%3Aunresolved+level%3Afatal+firstSeen%3A-1w) and [Top Crashers for Fenix Nightly](https://crash-stats.mozilla.org/topcrashers/?product=Fenix&version=99.0a1&days=3&_range_type=build)
 
 ## Things to note before starting:
 * Since we are focused on Java crashes, Sentry currently is the better choice.
@@ -29,7 +30,7 @@
 * If you recently landed a new module / change that is significant, contact the crash monitor so they are aware of it.
 
 ## Crash monitoring with Socorro
-* Look at [Top Crashers for Fenix Nightly](https://crash-stats.mozilla.org/topcrashers/?product=Fenix&version=0.0a1&days=3&_range_type=build) for reports on Nightly builds.
+* Look at [Top Crashers for Fenix Nightly](https://crash-stats.mozilla.org/topcrashers/?product=Fenix&version=99.0a1&days=3&_range_type=build) for reports on Nightly builds.
   * This will return zero results if GV build ID is greater than 3 days old. Change to the 7 day view and ask #releaseduty-mobile in Slack about the GV upgrade task being broken.
 * Ignore [INFO] issues.
 * Use Sentry, Github and Bugzilla to determine if the crash has already been reported.
