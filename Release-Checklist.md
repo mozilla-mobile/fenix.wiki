@@ -1,0 +1,1 @@
+Please see https://github.com/mozilla-mobile/fenix/blob/main/.github%2FISSUE_TEMPLATE%2Frelease_checklist.md
