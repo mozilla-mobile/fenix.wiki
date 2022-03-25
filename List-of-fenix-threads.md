@@ -47,3 +47,5 @@ pool-9-thread-1
 pool-9-thread-2
 queued-work-looper
 ```
+
+Note that `arch_disk_io_*` represents the kotlin io dispatcher.
