@@ -46,7 +46,7 @@ After the Beta cut, another task is to renew/remove all soon to expire telemetry
 1. Use the helper `tools/data_renewal_generate.py` to detected and generate files that will help create the following files:
  - `[release_version add 2]`_expiry_list.csv
  - `[release_version add 2]`_renewal_request.txt
-2. Upload the `[release_version add 2]`_expiry_list.csv to Google sheet and contact product to review.  For each telemetry listed answer decide for:
+2. Upload the `[release_version add 2]`_expiry_list.csv to Google sheet in this [shared Google Drive](https://drive.google.com/drive/u/0/folders/1lRcu1XT0TmT4sAxYTPFEiqxy-Qvsy-KU) and contact product to review.  For each telemetry listed answer decide for:
  - Renew the metric (for how long? Add 12 versions?)
  - Choose not to renew (but not delete)
  - Choose to remove the metric
