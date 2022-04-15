@@ -10,6 +10,7 @@
 ### Data and Telemetry
  * [Data Practices][datap]
  * [Implementing Telemetry][telimplement]
+ * [Renewing Telemetry][telrenew]
  * [Testing Telemetry Pings][teltest]
  * [Metric Feature Tags][metric]
 ### Strings
@@ -42,6 +43,7 @@
 [datap]: https://github.com/mozilla-mobile/fenix/wiki/Data-Practices
 [telimplement]: https://github.com/mozilla-mobile/fenix/wiki/Implementing-Telemetry
 [teltest]: https://github.com/mozilla-mobile/fenix/wiki/Test-telemetry-pings
+[telrenew]:https://github.com/mozilla-mobile/fenix/wiki/Creating-a-release-branch#renew-telemetry
 [metric]: https://github.com/mozilla-mobile/fenix/wiki/Metric-Feature-Tags
 [stringrem]: https://github.com/mozilla-mobile/fenix/wiki/Removing-strings
 [nimbus]: https://github.com/mozilla-mobile/fenix/wiki/Implementing-a-Nimbus-Experiment
