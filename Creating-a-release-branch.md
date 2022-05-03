@@ -43,7 +43,7 @@ See https://github.com/mozilla-mobile/fenix/pull/23640 for an example.
 
 After the Beta cut, another task is to renew/remove all soon to expire telemetry probes. What we're looking for is to create a list of telemetry that will expire in `[release_version add 2]`.  See [Firefox Release Calendar](https://wiki.mozilla.org/Release_Management/Calendar) for the current Release version.  There is a script that will help with finding these soon to expire telemetry.
 
-1. Use the helper `tools/data_renewal_generate.py` to detected and generate files that will help create the following files:
+1. Use the helper `python3 tools/data_renewal_generate.py release_version+2` to detected and generate files that will help create the following files:
  - `[release_version add 2]`_expiry_list.csv
  - `[release_version add 2]`_renewal_request.txt
 2. Upload the `[release_version add 2]`_expiry_list.csv to Google sheet in this [shared Google Drive](https://drive.google.com/drive/folders/1_ertMvn59eE9JmN721RqOjW6nNtxq9oS?usp=sharing) and contact product to review.  For each telemetry listed answer decide for:
