@@ -9,7 +9,7 @@
 
 ## What to do when monitoring crashes:
 * Look at Sentry Fenix-nightly overview.  Go though trending issues. [Sentry Dashboard](https://sentry.io/organizations/mozilla/projects/fenix-nightly/?project=6295546).
-* Look at Sentry custom search [Sentry Query](https://sentry.io/organizations/mozilla/issues/?project=6295546&query=is%3Aunresolved+level%3Afatal+firstSeen%3A-1w&statsPeriod=14d).
+* Look at Sentry custom search [Sentry Query](https://sentry.io/organizations/mozilla/issues/?project=6295546&query=is%3Aunresolved+level%3Afatal+firstSeen%3A-1w&sort=freq&statsPeriod=14d).
 * Sign up for https://groups.google.com/a/mozilla.org/g/stability to get a daily email on the stability of Fenix.
 
 ## How to determine a crash requires actions:
