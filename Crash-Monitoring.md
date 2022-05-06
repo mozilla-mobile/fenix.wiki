@@ -1,7 +1,7 @@
 ## Important
 * The main goal here is not to file an issue for every single distinct crash report, but to find regressions of new problems that need to be addressed.
 * Once you're familiar with the process this should not take more than 10 mins in the morning.
-* Quick links that you should check everyday [Sentry Query](https://sentry.io/organizations/mozilla/issues/?project=6295546&query=is%3Aunresolved+level%3Afatal+firstSeen%3A-1w&statsPeriod=14d) and [Socorro Query](https://crash-stats.mozilla.org/topcrashers/?product=Fenix&days=3&_range_type=build)
+* Quick links that you should check everyday [Sentry Query](https://sentry.io/organizations/mozilla/issues/?project=6295546&query=is%3Aunresolved+level%3Afatal+firstSeen%3A-1w&sort=freq&statsPeriod=14d) and [Socorro Query](https://crash-stats.mozilla.org/topcrashers/?product=Fenix&days=3&_range_type=build)
 
 ## Things to note before starting:
 * Since we are focused on Java crashes, Sentry currently is the better choice.
