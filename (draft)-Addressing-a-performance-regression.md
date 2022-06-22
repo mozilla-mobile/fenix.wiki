@@ -89,3 +89,9 @@ These files are the output of the script:
 
 
 With these files, we can identify which commit, introduced the regression by checking file by file which results are closer to the ones reported one the regression ticket. 
+
+After we found the regressing commit, we just have to update the ticket, posting our finding and tagging the person that introduced to research how to optimize the patch. Normally if the regression is significant we will ask to undo the commit until the patch is optimized.
+ 
+  
+### Identifying the source of the regression.
+Our main task, when looking for a performance regression is just to identify the faulty commit, but if we would like to figure out what is the exact cause, we will need to take profile from regressing version, and the version before to try to identify what could be causing the issue, checking the code path of the regressing commit could give us some hints to where to look. 
