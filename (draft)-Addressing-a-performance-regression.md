@@ -47,8 +47,9 @@ When the regression was not present [98455c01e](https://github.com/mozilla-mobil
 
 Using the commits we can construct this range:
 https://github.com/mozilla-mobile/fenix/compare/98455c01eeba7c63775f18817cd079f5d08b4513...2f7f5988fccad2cf2043eed4b6849b32a4c76048
+<img width="856" alt="commit range" src="https://user-images.githubusercontent.com/773158/175076734-9c585df2-7c5d-4b17-9135-9447643fb5d0.png">
 
-![image](https://user-images.githubusercontent.com/773158/174894546-ab7d995e-92da-4d3c-bb8d-cd8bb5252be6.png)
+
 
 With it we can see each commit that could introduced the regression. 
 
