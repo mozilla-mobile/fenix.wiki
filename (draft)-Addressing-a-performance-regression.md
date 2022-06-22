@@ -88,4 +88,4 @@ These files are the output of the script:
 * **Cold_main_first_frame-durations.txt**: Will contain the raw information of each repetition of the test.
 
 
-With this files we can identify which commit, introduce the regression, now we just have to check file by file identify when the regression is present. 
+With these files, we can identify which commit, introduced the regression by checking file by file which results are closer to the ones reported one the regression ticket. 
