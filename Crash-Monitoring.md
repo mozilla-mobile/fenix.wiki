@@ -18,6 +18,7 @@
 * Crashes that are spiking.
 * Crashes that are new.
 * Crashes that happen repeatedly and often.
+* Crashes that are happening to multiple users.
 
 ## When a crash report requires actions:
 * Is this a crash due to a recent change? If so, contact the developer.
