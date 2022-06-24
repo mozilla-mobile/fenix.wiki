@@ -58,7 +58,7 @@ With it we can see each commit that could introduced the regression.
 With the info that we found above, execute `backfill.py`
 
 ```
-perf-tools-main % python3 backfill.py --tests cold_main_first_frame --startcommit 98455c01eeba7c63775f18817cd079f5d08b4513 --endcommit 2f7f5988fccad2cf2043eed4b6849b32a4c76048 --git_remote_name[ https://github.com/mozilla-mobile/fenix.git](https://github.com/mozilla-mobile/fenix.git) --repository_to_test_path ../fenix fenix nightly armeabi-v7a commitsRange
+perf-tools-main % python3 backfill.py --tests cold_main_first_frame --startcommit 98455c01eeba7c63775f18817cd079f5d08b4513 --endcommit 2f7f5988fccad2cf2043eed4b6849b32a4c76048 --git_remote_name https://github.com/mozilla-mobile/fenix.git --repository_to_test_path ../fenix fenix nightly armeabi-v7a commitsRange
 ```
 
 Where:
