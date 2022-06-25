@@ -34,7 +34,6 @@
 ## Crash monitoring with Socorro
 * Look at [Top Crashers for Fenix Nightly](https://crash-stats.mozilla.org/topcrashers/?product=Fenix&days=3&_range_type=build&process_type=any) for reports on Nightly builds.
   * This will return zero results if GV build ID is greater than 3 days old. Change to the 7 day view and ask #releaseduty-mobile in Slack about the GV upgrade task being broken.
-* Ignore [INFO] issues.
 * Use Sentry, Github and Bugzilla to determine if the crash has already been reported.
 * If the crash is new and the volume is high, then consider raising an issue.
 * If the crash is a Native crash, file a bug using the crash-stats Bugzilla tab from a crash ID.
