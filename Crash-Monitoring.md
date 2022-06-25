@@ -23,9 +23,9 @@
 ## When a crash report requires actions:
 * Is this a crash due to a recent change? If so, contact the developer.
   * The histogram on the right side can help determine this along with checking the Firefox-Beta and Firefox Sentry products.
-* Triage the crash to determine if the issue is real and requires a Github issue to track it. 
+* Triage the crash to determine if the issue is real and requires a GitHub issue to track it. 
   * When filing an issue add a link to it as a comment in the Sentry crash for the products (nightly, beta, release) where the crash appears.
-* If a Github issue is required to track the crash, put the issue in the [Android Team Backlog Staging Board](https://github.com/orgs/mozilla-mobile/projects/70).
+* If a GitHub issue is required to track the crash, put the issue in the [Android Team Backlog Staging Board](https://github.com/orgs/mozilla-mobile/projects/70).
 * Notify the relevant teams on Slack/Matrix that there's a new crash in Nightly that needs urgent attention, e.g. **#synced-client-integrations** for all things involving application services (A-S), **#nimbus-rust-sdk** for Nimbus, and **[GeckoView on Matrix](https://chat.mozilla.org/#/room/#geckoview:mozilla.org)**.
 
 ## What can you do to help when not monitoring crashes
@@ -34,7 +34,7 @@
 ## Crash monitoring with Socorro
 * Look at [Top Crashers for Fenix Nightly](https://crash-stats.mozilla.org/topcrashers/?product=Fenix&days=3&_range_type=build&process_type=any) for reports on Nightly builds.
   * This will return zero results if GV build ID is greater than 3 days old. Change to the 7 day view and ask #releaseduty-mobile in Slack about the GV upgrade task being broken.
-* Use Sentry, Github and Bugzilla to determine if the crash has already been reported.
+* Use Sentry, GitHub and Bugzilla to determine if the crash has already been reported.
 * If the crash is new and the volume is high, then consider raising an issue.
 * If the crash is a Native crash, file a bug using the crash-stats Bugzilla tab from a crash ID.
-* If the crash is a Java crash, then consider opening an issue on Github.
+* If the crash is a Java crash, then consider opening an issue on GitHub.
