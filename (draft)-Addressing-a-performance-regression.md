@@ -3,10 +3,10 @@ To keep Fenix in a good shape, the performance team weekly runs multiple perform
 The main tests are:
 
 * MAIN first frame:
-Simulates a COLD MAIN (app icon launch) launch to report FullyDrawn/visual completeness, e.g when the user sees the app fully drawn after launching it.
+Simulates a COLD MAIN (app icon launch) launch to report FullyDrawn, e.g when the user sees the app fully drawn after launching it.
 
 * COLD VIEW Nav start:
-An app link launch to load a page. 
+An app link launch to load a page. It measures until "navigation starts" which is an internal Gecko event that indicates we're starting to load a page. 
 
 ### What to do after a performance regression is reported.
 
@@ -62,7 +62,7 @@ perf-tools-main % python3 backfill.py --tests cold_main_first_frame --startcommi
 ```
 
 Where:
-*  **cold_main_first_frame**: it's the test we would like to run.  
+*  **cold_main_first_frame**: it's the test we would like to run, we could also pass `cold_view_nav_start` depending on the regression type.  
 *  **--startcommit**: it's the commit before the regression.  
 *  **--endcommit** it's the commit where the regression appears.
 *  **--repository_to_test_path** is the path where your local Fenix repository is.
