@@ -23,6 +23,7 @@
 ### Performance
 * [Performance Testing and Reviews][perfrev]
 * [List of Fenix Threads][fenixthreads]
+* [Addressing a performance regression][addressing_a_performance_regression]
 ### Contributors
  * [Guide to Merging Contributor PRs][contriprs]
 ## Archive
@@ -54,3 +55,4 @@
 [teamproc]: https://github.com/mozilla-mobile/fenix/wiki/Firefox-for-Android-Team-Processes
 [testplan]: https://github.com/mozilla-mobile/fenix/wiki/Development-Test-Plan
 [telarch]: https://github.com/mozilla-mobile/fenix/wiki/Telemetry:-implementation,-reviews,-renewals
+[addressing_a_performance_regression]: https://github.com/mozilla-mobile/fenix/wiki/Addressing-a-performance-regression
