@@ -93,10 +93,11 @@ With these files, we can identify which commit, introduced the regression by che
 
 After we found the regressing commit, we just have to update the ticket, posting our finding and tagging the person that introduced to research how to optimize the patch. Normally if the regression is significant we will ask to undo the commit until the patch is optimized.
 
-#Extra tips:
+## Extra tips:
 * In case you would like to run the same test that are run via `backfil` for an specific APK, you can find more information [here](https://wiki.mozilla.org/Performance/Fenix/Performance_reviews#Measuring_cold_start_up_duration).
 * If you would like to graph the results you can use `python3 analyze_durations.py --graph results.txt`.
 *Just keep in mind, the results provide from the Performance team are from running the tests on a Moto G 5. Running on a more powerful device could cause the results to diverge.
+* In case, you need to start recording a profile in startup https://profiler.firefox.com/docs/#/./guide-startup-shutdown?id=firefox-for-android.
   
 
 ### Identifying the source of the regression.
