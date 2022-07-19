@@ -1,7 +1,7 @@
 These are instructions for preparing a release branch for Fenix Beta release. For reference, the AC release checklist can be found at https://mozac.org/contributing/release-checklist. 
 Instead of updating the AC version manually, you could also wait for automation to update the [ac version](https://github.com/mozilla-mobile/fenix/actions/workflows/update-ac.yml).
 
-### Creating a new Beta release branch
+### Creating a new Beta release branch (note: steps under this section will be handled by the relman team moving starting July 2022)
 
 1. Create a branch name with the format `releases_v[beta_version].0.0` (for example: `releases_v87.0.0`) off of the `main` branch using the GitHub UI. `[beta_version]` should follow the Firefox Beta version number. See [Firefox Release Calendar](https://wiki.mozilla.org/Release_Management/Calendar).
 2. Create a pull request with the following commit format `Set version to [beta_version].0.0` targeting the `releases_v[beta_version].0.0` branch to pin the Android Components `VERSION` to `[beta_version].0.0`.
