@@ -29,7 +29,7 @@ Instead of updating the AC version manually, you could also wait for automation 
 
 See https://github.com/mozilla-mobile/fenix/pull/22739 for an example.
 
-### Starting the next Nightly development cycle
+## Starting the next Nightly development cycle
 
 We need to also update `version.txt` for the `main` branch in order to prepare beta versions of our Nightly release.
 
