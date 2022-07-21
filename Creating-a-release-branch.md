@@ -1,7 +1,7 @@
 These are instructions for preparing a release branch for Fenix Beta release. For reference, the AC release checklist can be found at https://mozac.org/contributing/release-checklist. 
 Instead of updating the AC version manually, you could also wait for automation to update the [ac version](https://github.com/mozilla-mobile/fenix/actions/workflows/update-ac.yml).
 
-### Creating a new Beta release branch (note: steps under this section will be handled by the relman team moving starting July 2022)
+### [Release Management] Creating a new Beta release branch (note: steps under this section will be handled by the relman team moving starting July 2022)
 
 > _1. Create a branch name with the format `releases_v[beta_version].0.0` (for example: `releases_v87.0.0`) off of the `main` branch using the GitHub UI. `[beta_version]` should follow the Firefox Beta version number. See [Firefox Release Calendar](https://wiki.mozilla.org/Release_Management/Calendar)._
 > _2. Create a pull request with the following commit format `Set version to [beta_version].0.0` targeting the `releases_v[beta_version].0.0` branch to pin the Android Components `VERSION` to `[beta_version].0.0`._
@@ -29,7 +29,7 @@ Instead of updating the AC version manually, you could also wait for automation 
 
 > _See https://github.com/mozilla-mobile/fenix/pull/22739 for an example._
 
-## Starting the next Nightly development cycle
+## [Dev Team] Starting the next Nightly development cycle
 
 We need to also update `version.txt` for the `main` branch in order to prepare beta versions of our Nightly release.
 
@@ -39,7 +39,7 @@ We need to also update `version.txt` for the `main` branch in order to prepare b
 
 See https://github.com/mozilla-mobile/fenix/pull/23640 for an example.
 
-### Renew telemetry
+### [Dev Team] Renew telemetry
 
 After the Beta cut, another task is to renew/remove all soon to expire telemetry probes. What we're looking for is to create a list of telemetry that will expire in `[beta_version add 2]`.  See [Firefox Release Calendar](https://wiki.mozilla.org/Release_Management/Calendar) for the current Release version.  There is a script that will help with finding these soon to expire telemetry.
 
@@ -56,7 +56,7 @@ After the Beta cut, another task is to renew/remove all soon to expire telemetry
  - When will this collection now expire?
  - Why was the initial period of collection insufficient? 
 
-### Remove unused strings
+### [Dev Team] Remove unused strings
 
 Now that we made the Beta cut, we can remove all the unused strings marked moz:removedIn <= `[release_version subtract 1]`. `[release_version]` should follow the Firefox Release version. See [Firefox Release Calendar](https://wiki.mozilla.org/Release_Management/Calendar) for the current Release version.
 
