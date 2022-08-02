@@ -1,43 +1,35 @@
-These are instructions for preparing a release branch for Fenix Beta release. For reference, the AC release checklist can be found at https://mozac.org/contributing/release-checklist. 
-Instead of updating the AC version manually, you could also wait for automation to update the [ac version](https://github.com/mozilla-mobile/fenix/actions/workflows/update-ac.yml).
+These are instructions for preparing a release branch for Fenix Beta release. For reference, the AC release checklist can be found at https://mozac.org/contributing/release-checklist.
 
-### [Release Management] Creating a new Beta release branch (note: steps under this section will be handled by the relman team moving starting July 2022)
+## [Release Management] Creating a new Beta release branch
+**This part is 100% covered by the Release Management team. The dev team should not perform these steps.**
 
-> _1. Create a branch name with the format `releases_v[beta_version].0.0` (for example: `releases_v87.0.0`) off of the `main` branch using the GitHub UI. `[beta_version]` should follow the Firefox Beta version number. See [Firefox Release Calendar](https://wiki.mozilla.org/Release_Management/Calendar)._
-> _2. Create a pull request with the following commit format `Set version to [beta_version].0.0` targeting the `releases_v[beta_version].0.0` branch to pin the Android Components `VERSION` to `[beta_version].0.0`._
-
->     _```diff_
->     _diff --git a/buildSrc/src/main/java/AndroidComponents.kt b/buildSrc/src/main/java/AndroidComponents.kt_
->     _index 1f3e0dba90..1cfef784e4 100644_
->     _--- a/buildSrc/src/main/java/AndroidComponents.kt_
->     _+++ b/buildSrc/src/main/java/AndroidComponents.kt_
->     _@@ -3,5 +3,5 @@_
->       _* file, You can obtain one at http://mozilla.org/MPL/2.0/. */_
-
->      _object AndroidComponents {_
->     _-    const val VERSION = "73.0.20210223143117"_
->     _+    const val VERSION = "73.0.0"_
->      _}_
-
->     _```_
->     
-> _3. Verify that `version.txt` already refers to the Fenix Beta release version `[beta_version].0.0-beta.1` in the `releases_v[beta_version].0.0` branch. Bump it up manually if necessary._
-> _4. Announce the new `releases_v[beta_version].0.0` branch on Slack in #releaseduty-mobile._
-> _5. Automation should take over after you land your PR into the upstream `releases_v[beta_version].0.0` branch. You can verify by clicking on the branch in the UI, and looking for the green/yellow dot that will list links to the running build tasks._
-
-> _<img width="399" alt="Screen Shot 2021-06-01 at 12 45 10 PM" src="https://user-images.githubusercontent.com/1190888/120370929-2cce1480-c2e3-11eb-8541-ca1b1f02c1ab.png">_
-
-> _See https://github.com/mozilla-mobile/fenix/pull/22739 for an example._
+1. Create a branch name with the format `releases_v[beta_version].0.0` (for example: `releases_v87.0.0`) off of the `main` branch using the GitHub UI. `[beta_version]` should follow the Firefox Beta version number. See [Firefox Release Calendar](https://wiki.mozilla.org/Release_Management/Calendar).
+2. Verify that `version.txt` already refers to the Fenix Beta release version `[beta_version].0b1` in the `releases_v[beta_version].0.0` branch. Bump it manually if necessary.
+3. In the `main` branch, create a pull request to update `version.txt` to `[nightly_version].0b1`. Land the updated `version.txt` into `main` with a review from someone from RelMan (#releaseduty-mobile). See [#26177](https://github.com/mozilla-mobile/fenix/pull/26177) for example.
+4. Notify the dev team that they can start the new Nightly development cycle per the steps given in the next section ⬇️
+5. Once the new AC `v[beta_version].0.0` release is ready (see the [AC release checklist](https://mozac.org/contributing/release-checklist)), create a pull request targeting the `releases_v[beta_version].0.0` branch to pin the Android Components `VERSION` to `[beta_version].0.0`. The commit message should be `Set Android-Components version to [beta_version].0.0`.
+```diff
+diff --git a/buildSrc/src/main/java/AndroidComponents.kt b/buildSrc/src/main/java/AndroidComponents.kt
+index 302afa04fa50..7519460c931a 100644
+--- a/buildSrc/src/main/java/AndroidComponents.kt
++++ b/buildSrc/src/main/java/AndroidComponents.kt
+@@ -3,5 +3,5 @@
+  * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
+ 
+ object AndroidComponents {
+-    const val VERSION = "104.0.20220725143152"
++    const val VERSION = "104.0.0"
+ }
+```
+6. Announce the new `releases_v[beta_version].0.0` branch on Slack in #releaseduty-mobile.
+7. Once the AC version bump has landed, create the new Fenix Beta release in [Ship-It](https://shipit.mozilla-releng.net/) per normal practice.
 
 ## [Dev Team] Starting the next Nightly development cycle
+**Release Management will take care of updating `version.txt` for the `main` branch in order to prepare beta versions of our Nightly release.**
 
-We need to also update `version.txt` for the `main` branch in order to prepare beta versions of our Nightly release.
+### [Dev Team] Create new milestone
 
-1. Create a new [milestone](https://github.com/mozilla-mobile/fenix/milestones) for the `[nightly_version]` and close the existing `[beta_version]` milestone. Bump all the remaining open issues in the closed milestone to the new Nightly milestone or remove the tagged milestone depending on what is appropriate.
-2. In the `main` branch, create a pull request to update the `version.txt` to `[nightly_version].0.0-beta.1`.
-3. Land the updated `version.txt` into `main` with a review from someone from relman (#releaseduty-mobile).
-
-See https://github.com/mozilla-mobile/fenix/pull/23640 for an example.
+Create a new [milestone](https://github.com/mozilla-mobile/fenix/milestones) for the `[nightly_version]` and close the existing `[beta_version]` milestone. Bump all the remaining open issues in the closed milestone to the new Nightly milestone or remove the tagged milestone depending on what is appropriate.
 
 ### [Dev Team] Renew telemetry
 
@@ -67,7 +59,3 @@ Now that we made the Beta cut, we can remove all the unused strings marked moz:r
 ### Ask for Help
 
 If you run into any problems, please ask any questions on Slack in #releaseduty-mobile.
-
-References:
-- https://github.com/mozilla-mobile/fenix/tree/releases_v90.0.0
-- https://github.com/mozilla-mobile/fenix/pull/19747
