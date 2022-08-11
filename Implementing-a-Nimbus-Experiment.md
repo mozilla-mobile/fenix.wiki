@@ -1,4 +1,4 @@
-Follow instructions in https://experimenter.info/fenix-engineers/.
+Follow instructions in https://experimenter.info/mobile-feature-api.
 Example implementation [here](https://github.com/mozilla-mobile/fenix/pull/23996)
 
 There are some clarification on how to test your Nimbus implementation:
