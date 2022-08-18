@@ -1,4 +1,5 @@
 Follow instructions in https://experimenter.info/mobile-feature-api.
+Nimbus FML https://experimenter.info/fml-spec/
 Example implementation [here](https://github.com/mozilla-mobile/fenix/pull/23996)
 
 There are some clarification on how to test your Nimbus implementation:
