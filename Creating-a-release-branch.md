@@ -51,6 +51,7 @@ After the Beta cut, another task is to renew/remove all soon to expire telemetry
 4. Create a PR for review.  Modify `[nightly_version add 2]`_renewal_request.txt and paste it to the PR for data review.  Make sure to add the answers for:
  - When will this collection now expire?
  - Why was the initial period of collection insufficient? 
+This comment can be auto-generated using the filled `[nightly_version add 2]`_expiry_list.csv and the `tools/data_renewal_request.py` helper. Copy the filled CSV into the tools directory and run the script to create a `[nightly_version add 2]`_filled_renewal_request.txt file that will contain the text required for data review.
 
 ### [Dev Team] Remove unused strings
 
