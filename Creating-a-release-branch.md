@@ -51,6 +51,7 @@ After the Beta cut, another task is to renew/remove all soon to expire telemetry
 4. Create a PR for review.  Modify `[nightly_version add 2]`_renewal_request.txt and paste it to the PR for data review. This comment can be auto-generated using the filled `[nightly_version add 2]`_expiry_list.csv and the `tools/data_renewal_request.py` helper. Copy the filled CSV into the tools directory and run the script to create a `[nightly_version add 2]`_filled_renewal_request.txt file that will contain the text required for data review. Make sure it includes (or add manually if necessary):
  - When will this collection now expire?
  - Why was the initial period of collection insufficient? 
+5. Please also check if you're responsible for Focus telemetry renewal.
 
 ### [Dev Team] Remove unused strings
 
@@ -59,6 +60,7 @@ Now that we made the Beta cut, we can remove all the unused strings marked moz:r
 1. File a GitHub issue named "Remove all unused strings marked moz:removedIn <= `[release_version subtract 1]`".
 2. Search and remove all strings marked `moz:removedIn="[release_version subtract 1]"`.
 3. Put up a pull request. 
+4. Please also check if you're responsible for Focus as well.
 
 ### Ask for Help
 
