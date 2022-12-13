@@ -48,10 +48,11 @@ After the Beta cut, another task is to renew/remove all soon to expire telemetry
  - Choose to remove the metric
  - Renew the metric and set to never expire (this should only be for business critical metrics)
 3. Note that `metrics.yaml` is also modified.  Once the review is over, continue to modify `metrics.yaml` to match the decision made in the Google sheet.  Make sure to add the PR link and if the telemetry never expires, add the email of the owner as contact.
-4. Create a PR for review.  Modify `[nightly_version add 2]`_renewal_request.txt and paste it to the PR for data review. This comment can be auto-generated using the filled `[nightly_version add 2]`_expiry_list.csv and the `tools/data_renewal_request.py` helper. Copy the filled CSV into the tools directory and run the script to create a `[nightly_version add 2]`_filled_renewal_request.txt file that will contain the text required for data review. Make sure it includes (or add manually if necessary):
+4. File an issue for telemetry renewal so that a patch can target it and visibility can be increased for Product, as a reminder to to address the expiring metrics. 
+5. Create a PR for review.  Modify `[nightly_version add 2]`_renewal_request.txt and paste it to the PR for data review. This comment can be auto-generated using the filled `[nightly_version add 2]`_expiry_list.csv and the `tools/data_renewal_request.py` helper. Copy the filled CSV into the tools directory and run the script to create a `[nightly_version add 2]`_filled_renewal_request.txt file that will contain the text required for data review. Make sure it includes (or add manually if necessary):
  - When will this collection now expire?
  - Why was the initial period of collection insufficient? 
-5. Please also check if you're responsible for Focus telemetry renewal.
+6. Please also check if you're responsible for Focus telemetry renewal.
 
 ### [Dev Team] Remove unused strings
 
