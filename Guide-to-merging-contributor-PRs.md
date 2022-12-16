@@ -1,6 +1,6 @@
-# Guide to review and merge contributor PRs for Firefox Android team members
+# Guide to merging contributor PRs for Firefox Android team members
 
-Contributor PRs will run a specific suite of CI tests (excluding UI tests) in order to protect secrets. Once a Firefox Android team member has reviewed the PR and deemed it safe, we can use the following steps to run the full CI suite.
+Contributor PRs will run only a specific suite of CI tests (excluding UI tests) in order to protect secrets. Once a Firefox Android team member has reviewed the PR and deemed it safe, we can use the following steps to run the full CI suite and land the patch.
 
 ## Command line instructions
 
@@ -11,7 +11,7 @@ _Note: these instructions use https://cli.github.com/_
 git fetch --all
 gh pr checkout <PR number>` or `gh pr checkout <PR number> -R mozilla-mobile/fenix
 
-# Example: 
+# Example:
 gh pr checkout 12345 -R mozilla-mobile/fenix # for https://github.com/mozilla-mobile/fenix/pull/12345
 ```
 2. Rename your local branch's name
@@ -30,12 +30,23 @@ git push origin <pr-branch-name>
 git push origin ci-for-my-fun-branch1
 ```
 
-**Do not use the contributor's branch name exactly.** This may trigger a situation where the contributor PR blocks the merge queue and we're unable to land any changes.
-
 4. Create a PR from _your fork's_ copy of the branch e.g. https://github.com/mozilla-mobile/fenix/compare/main...eliserichards:my-fun-branch1
 
-Once you create this PR, all of the CI will run. Once everything is green, you will be able to add the "needs landing" label to merge.
+* Please note in the PR description which PR you are running CI for. Example: https://github.com/mozilla-mobile/fenix/pull/27530
 
-Please try to note in the PR description which PR you are running CI for.
+***
 
-5. Merge _your_ PR, and close the original PR since it is no longer needed. **Do not merge the original contributor PR:** while it'd be preferable, it will block the merge queue requiring manual intervention! See [#20598](https://github.com/mozilla-mobile/fenix/issues/20598): the functionality appears to have broken with the introduction of mergify.
+**Once you create this PR, the CI for both the original and the duplicate PRs will run. When everything is green, you can merge either of them.**
+
+5. To land the duplicate, close the original PR first, refresh mergify (`@Mergifyio refresh`), and then add `needs-landing` label to your PR. 
+
+* Mergify won’t merge the duplicate while the original is open, since they both have the same SHA and mergify does honour the first one over those created consequently.
+
+OR
+
+5. To land the original:
+* i. Make sure that contributor's branch hasn't diverged from yours (they must have the same SHA).
+* ii. The change has to be on the top of the main branch when it is first in line in the merge queue. 
+* iii. It requires the needs-landing label. 
+
+**NB**: Adding `needs-landing` label while failing to ensure the same SHA will block the mergify queue and will require manual intervention: mergify will trigger CI for the original PR again and wait for it to finish, but CI won’t run all the checks because there is no PR with the same SHA any more that backs it up. If that happens, talk to the release team.
