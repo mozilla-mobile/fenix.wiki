@@ -7,18 +7,17 @@ These are instructions for preparing a release branch for Fenix Beta release. Fo
 2. Verify that `version.txt` already refers to the Fenix Beta release version `[beta_version].0b1` in the `releases_v[beta_version].0.0` branch. Bump it manually if necessary.
 3. In the `main` branch, create a pull request to update `version.txt` to `[nightly_version].0b1`. Land the updated `version.txt` into `main` with a review from someone from RelMan (#releaseduty-mobile). See [#26177](https://github.com/mozilla-mobile/fenix/pull/26177) for example.
 4. Notify the dev team that they can start the new Nightly development cycle per the steps given in the next section ⬇️
-5. Once the new AC `v[beta_version].0.0` release is ready (see the [AC release checklist](https://mozac.org/contributing/release-checklist)), create a pull request targeting the `releases_v[beta_version].0.0` branch to pin the Android Components `VERSION` to `[beta_version].0.0`. The commit message should be `Set Android-Components version to [beta_version].0.0`.
+5. Once the new AC `v[beta_version].0b1` release is ready (see the [AC release checklist](https://mozac.org/contributing/release-checklist)), create a pull request targeting the `releases_v[beta_version].0.0` branch to pin the Android Components `VERSION` to `[beta_version].0b1`. The commit message should be `Set Android-Components version to [beta_version].0b1`.
 ```diff
 diff --git a/buildSrc/src/main/java/AndroidComponents.kt b/buildSrc/src/main/java/AndroidComponents.kt
-index 302afa04fa50..7519460c931a 100644
 --- a/buildSrc/src/main/java/AndroidComponents.kt
 +++ b/buildSrc/src/main/java/AndroidComponents.kt
 @@ -3,5 +3,5 @@
   * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
  
  object AndroidComponents {
--    const val VERSION = "104.0.20220725143152"
-+    const val VERSION = "104.0.0"
+-    const val VERSION = "110.0.20230115143320"
++    const val VERSION = "110.0b1"
  }
 ```
 6. Announce the new `releases_v[beta_version].0.0` branch on Slack in #releaseduty-mobile.
