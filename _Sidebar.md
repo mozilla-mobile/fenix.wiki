@@ -14,7 +14,7 @@
  * [Testing Telemetry Pings][teltest]
  * [Metric Feature Tags][metric]
 ### Strings
- * [Working with Strings][stringrem]
+ * [Working with Strings][working_with_strings]
 ### Experimentation and Nimbus
  * [Implementing a Nimbus Experiment][nimbus]
 ### Managing Crashes
