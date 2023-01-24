@@ -14,7 +14,7 @@
  * [Testing Telemetry Pings][teltest]
  * [Metric Feature Tags][metric]
 ### Strings
- * [Working with Strings][working_with_strings]
+ * [Working with Strings][stringrem]
 ### Experimentation and Nimbus
  * [Implementing a Nimbus Experiment][nimbus]
 ### Managing Crashes
@@ -46,7 +46,7 @@
 [teltest]: https://github.com/mozilla-mobile/fenix/wiki/Test-telemetry-pings
 [telrenew]:https://github.com/mozilla-mobile/fenix/wiki/Creating-a-release-branch#renew-telemetry
 [metric]: https://github.com/mozilla-mobile/fenix/wiki/Metric-Feature-Tags
-[stringrem]: https://github.com/mozilla-mobile/fenix/wiki/Removing-strings
+[stringrem]: https://github.com/mozilla-mobile/fenix/wiki/Working-with-Strings
 [nimbus]: https://github.com/mozilla-mobile/fenix/wiki/Implementing-a-Nimbus-Experiment
 [perfrev]: https://wiki.mozilla.org/Performance/Fenix/Performance_reviews
 [fenixthreads]: https://github.com/mozilla-mobile/fenix/wiki/List-of-fenix-threads
