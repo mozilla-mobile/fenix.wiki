@@ -44,7 +44,7 @@
 [datap]: https://github.com/mozilla-mobile/fenix/wiki/Data-Practices
 [telimplement]: https://github.com/mozilla-mobile/fenix/wiki/Implementing-Telemetry
 [teltest]: https://github.com/mozilla-mobile/fenix/wiki/Test-telemetry-pings
-[telrenew]:https://github.com/mozilla-mobile/fenix/wiki/Creating-a-release-branch#renew-telemetry
+[telrenew]:https://github.com/mozilla-mobile/fenix/blob/main/docs/Creating-a-release-branch.md#dev-team-renew-telemetry
 [metric]: https://github.com/mozilla-mobile/fenix/wiki/Metric-Feature-Tags
 [stringrem]: https://github.com/mozilla-mobile/fenix/wiki/Working-with-Strings
 [nimbus]: https://github.com/mozilla-mobile/fenix/wiki/Implementing-a-Nimbus-Experiment
